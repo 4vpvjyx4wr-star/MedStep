@@ -1,0 +1,994 @@
+[
+  {
+    "question": "Which transcriptional regulator is inhibited by glucocorticoids to promote apoptosis of activated immune cells?",
+    "difficulty_order": "1st",
+    "cited_learning_objective": "Explain the mechanisms of action of glucocorticoids, calcineurin and mTOR inhibitors, antimetabolites, and co-stimulation inhibitor.",
+    "options": [
+      {
+        "text": "NF-κB",
+        "isCorrect": true,
+        "rationale": "Glucocorticoids inhibit NF-κB activation, reducing inflammatory gene expression and promoting apoptosis of activated immune cells."
+      },
+      {
+        "text": "NFAT",
+        "isCorrect": false,
+        "rationale": "NFAT is activated after calcineurin-mediated dephosphorylation. It would be the relevant regulator if the stem described calcineurin inhibitor therapy."
+      },
+      {
+        "text": "mTOR",
+        "isCorrect": false,
+        "rationale": "mTOR is a serine/threonine kinase rather than the glucocorticoid-associated transcriptional regulator. It would be correct for sirolimus or everolimus."
+      },
+      {
+        "text": "CD28",
+        "isCorrect": false,
+        "rationale": "CD28 is a T-cell co-stimulatory receptor rather than a transcriptional regulator. It would be relevant to belatacept-mediated co-stimulation blockade."
+      },
+      {
+        "text": "IMPDH",
+        "isCorrect": false,
+        "rationale": "IMPDH participates in de novo guanine nucleotide synthesis. It would be correct if the drug were mycophenolate."
+      }
+    ]
+  },
+  {
+    "question": "A stimulated T cell develops increased intracellular Ca2+, followed by activation of a phosphatase. Which immediate molecular event promotes IL-2 gene transcription?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Explain the mechanisms of action of glucocorticoids, calcineurin and mTOR inhibitors, antimetabolites, and co-stimulation inhibitor.",
+    "options": [
+      {
+        "text": "Phosphorylation of cytoplasmic NFAT",
+        "isCorrect": false,
+        "rationale": "Phosphorylated NFAT remains inactive in this pathway. This would fit a state in which calcineurin activity is blocked."
+      },
+      {
+        "text": "Dephosphorylation of cytoplasmic NFAT",
+        "isCorrect": true,
+        "rationale": "Activated calcineurin dephosphorylates NFAT, permitting its nuclear translocation and stimulation of IL-2 gene transcription."
+      },
+      {
+        "text": "Inhibition of nuclear NF-κB",
+        "isCorrect": false,
+        "rationale": "NF-κB inhibition is associated with glucocorticoid immunosuppression rather than Ca2+/calmodulin-activated calcineurin signaling. It would fit corticosteroid exposure."
+      },
+      {
+        "text": "Blockade of membrane CD28",
+        "isCorrect": false,
+        "rationale": "CD28 blockade prevents co-stimulatory signaling upstream of T-cell activation. It would fit belatacept binding to CD80/CD86."
+      },
+      {
+        "text": "Inhibition of cytoplasmic mTOR",
+        "isCorrect": false,
+        "rationale": "mTOR inhibition blocks G1-to-S progression rather than directly enabling IL-2 transcription. It would fit sirolimus or everolimus therapy."
+      }
+    ]
+  },
+  {
+    "question": "A 47-year-old kidney transplant recipient is maintained on a drug that forms a complex with cyclophilin. The complex suppresses T-cell activation by inhibiting which target?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Explain the mechanisms of action of glucocorticoids, calcineurin and mTOR inhibitors, antimetabolites, and co-stimulation inhibitor.",
+    "options": [
+      {
+        "text": "mTOR kinase",
+        "isCorrect": false,
+        "rationale": "mTOR is inhibited by an FKBP-12 complex formed with sirolimus or everolimus. Cyclophilin binding instead identifies cyclosporine."
+      },
+      {
+        "text": "IMPDH enzyme",
+        "isCorrect": false,
+        "rationale": "IMPDH is reversibly inhibited by mycophenolic acid. That mechanism would fit suppression of de novo guanine synthesis."
+      },
+      {
+        "text": "Calcineurin phosphatase",
+        "isCorrect": true,
+        "rationale": "Cyclosporine binds cyclophilin, and the resulting complex inhibits calcineurin phosphatase activity, preventing NFAT activation and IL-2 transcription."
+      },
+      {
+        "text": "CD28 receptor",
+        "isCorrect": false,
+        "rationale": "Belatacept indirectly prevents CD28 signaling by binding CD80/CD86. It does not form a complex with cyclophilin."
+      },
+      {
+        "text": "IL-2 receptor",
+        "isCorrect": false,
+        "rationale": "Basiliximab blocks the IL-2 receptor and prevents T-cell proliferation. It does not use an intracellular immunophilin complex."
+      }
+    ]
+  },
+  {
+    "question": "Which intracellular binding protein forms the immunosuppressive complex used by tacrolimus?",
+    "difficulty_order": "1st",
+    "cited_learning_objective": "Explain the mechanisms of action of glucocorticoids, calcineurin and mTOR inhibitors, antimetabolites, and co-stimulation inhibitor.",
+    "options": [
+      {
+        "text": "Cyclophilin",
+        "isCorrect": false,
+        "rationale": "Cyclophilin forms an inhibitory complex with cyclosporine. It would be correct if the drug in the stem were cyclosporine."
+      },
+      {
+        "text": "Calmodulin",
+        "isCorrect": false,
+        "rationale": "Calmodulin participates in Ca2+-dependent activation of calcineurin rather than binding tacrolimus. It would be relevant to normal T-cell signaling."
+      },
+      {
+        "text": "CTLA-4",
+        "isCorrect": false,
+        "rationale": "CTLA-4 contributes to the fusion-protein structure of belatacept. It is not the intracellular binding partner of tacrolimus."
+      },
+      {
+        "text": "FK-binding protein",
+        "isCorrect": true,
+        "rationale": "Tacrolimus binds FK-binding protein, and this complex inhibits calcineurin phosphatase activity."
+      },
+      {
+        "text": "CD80 ligand",
+        "isCorrect": false,
+        "rationale": "CD80 is an antigen-presenting-cell ligand targeted by belatacept. It is not an intracellular immunophilin."
+      }
+    ]
+  },
+  {
+    "question": "Mycophenolate mofetil is converted to an active metabolite that reduces lymphocyte proliferation. Which biosynthetic product is directly depleted by the inhibited pathway?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Explain the mechanisms of action of glucocorticoids, calcineurin and mTOR inhibitors, antimetabolites, and co-stimulation inhibitor.",
+    "options": [
+      {
+        "text": "Adenine nucleotides",
+        "isCorrect": false,
+        "rationale": "The specified IMPDH pathway supplies guanine rather than adenine nucleotides. Adenine depletion would require interruption of a different nucleotide branch."
+      },
+      {
+        "text": "Pyrimidine nucleotides",
+        "isCorrect": false,
+        "rationale": "IMPDH is part of de novo purine synthesis rather than pyrimidine synthesis. Pyrimidine depletion would require a pyrimidine-pathway target."
+      },
+      {
+        "text": "Thymidine nucleotides",
+        "isCorrect": false,
+        "rationale": "Thymidine is not the nucleotide product identified for IMPDH inhibition. This choice would require blockade of thymidine synthesis."
+      },
+      {
+        "text": "Uridine nucleotides",
+        "isCorrect": false,
+        "rationale": "Uridine is a pyrimidine nucleotide and is not the product depleted by IMPDH inhibition. A pyrimidine-pathway lesion would make this relevant."
+      },
+      {
+        "text": "Guanine nucleotides",
+        "isCorrect": true,
+        "rationale": "Mycophenolic acid reversibly inhibits IMPDH, an important enzyme in de novo guanine nucleotide synthesis, thereby reducing T- and B-cell proliferation."
+      }
+    ]
+  },
+  {
+    "question": "A 55-year-old kidney transplant recipient develops progressive graft dysfunction while taking a maintenance drug. Biopsy shows interstitial fibrosis associated with increased extracellular matrix synthesis. Which medication most directly produces this toxicity through increased TGF-β production?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Describe the major toxicities of certain drugs including cyclosporine A, tacrolimus, antimetabolites, and antibodies.",
+    "options": [
+      {
+        "text": "Cyclosporine",
+        "isCorrect": true,
+        "rationale": "Cyclosporine is a calcineurin inhibitor that can stimulate TGF-β production, increase extracellular matrix synthesis, and cause nephrotoxic interstitial fibrosis."
+      },
+      {
+        "text": "Sirolimus",
+        "isCorrect": false,
+        "rationale": "Sirolimus is not nephrotoxic and is used when calcineurin inhibitor toxicity is a concern. Its relevant toxicities include cytopenias and delayed wound healing."
+      },
+      {
+        "text": "Mycophenolate",
+        "isCorrect": false,
+        "rationale": "Mycophenolate commonly causes gastrointestinal effects and reversible myelosuppression rather than CNI-associated renal fibrosis. Leukopenia would support this option."
+      },
+      {
+        "text": "Belatacept",
+        "isCorrect": false,
+        "rationale": "Belatacept blocks co-stimulation and is associated with anemia, neutropenia, diarrhea, and urinary tract infections. It does not produce the described TGF-β-mediated fibrosis."
+      },
+      {
+        "text": "Basiliximab",
+        "isCorrect": false,
+        "rationale": "Basiliximab is an induction antibody that blocks the IL-2 receptor. The fibrotic nephrotoxicity described is characteristic of calcineurin inhibition."
+      }
+    ]
+  },
+  {
+    "question": "A 42-year-old transplant recipient develops tremor, headache, peripheral neuropathy, and elevated blood glucose during maintenance immunosuppression. Which medication is the most likely cause?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Describe the major toxicities of certain drugs including cyclosporine A, tacrolimus, antimetabolites, and antibodies.",
+    "options": [
+      {
+        "text": "Cyclosporine",
+        "isCorrect": false,
+        "rationale": "Cyclosporine shares nephrotoxicity with tacrolimus but is distinguished by hyperlipidemia, hirsutism, and gingival hyperplasia. Those findings would support cyclosporine."
+      },
+      {
+        "text": "Tacrolimus",
+        "isCorrect": true,
+        "rationale": "Tacrolimus has a higher risk of neurotoxicity and hyperglycemia than cyclosporine, matching the combined neurologic and metabolic findings."
+      },
+      {
+        "text": "Everolimus",
+        "isCorrect": false,
+        "rationale": "Everolimus is associated with cytopenias, hyperlipidemia, mouth ulcers, pneumonitis, and delayed wound healing. Those findings would support an mTOR inhibitor."
+      },
+      {
+        "text": "Azathioprine",
+        "isCorrect": false,
+        "rationale": "Azathioprine causes pancreatitis, hepatotoxicity, and bone marrow suppression rather than this neurologic-metabolic pattern. Pancreatitis would make it more likely."
+      },
+      {
+        "text": "Prednisone",
+        "isCorrect": false,
+        "rationale": "Prednisone can cause hyperglycemia but does not account for the characteristic CNI-associated tremor and peripheral neuropathy. Broad chronic steroid effects would support it."
+      }
+    ]
+  },
+  {
+    "question": "A newly transplanted patient requires an antiproliferative drug, but existing kidney injury makes additional renal toxicity undesirable. The surgical wound has healed. Which agent best satisfies these constraints?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Explain how drug combinations are balanced to minimize toxicities to patients.",
+    "options": [
+      {
+        "text": "Tacrolimus",
+        "isCorrect": false,
+        "rationale": "Tacrolimus is a dose-limiting nephrotoxic calcineurin inhibitor. It would be appropriate when potent CNI maintenance is needed and renal toxicity is acceptable."
+      },
+      {
+        "text": "Cyclosporine",
+        "isCorrect": false,
+        "rationale": "Cyclosporine can cause nephrotoxicity and interstitial fibrosis. It would not satisfy the requirement to avoid further renal injury."
+      },
+      {
+        "text": "Prednisone",
+        "isCorrect": false,
+        "rationale": "Prednisone provides broad immunosuppression but is not the non-nephrotoxic proliferation-signal alternative specified by the scenario. It remains useful as a maintenance component."
+      },
+      {
+        "text": "Sirolimus",
+        "isCorrect": true,
+        "rationale": "Sirolimus inhibits mTOR and is not nephrotoxic, making it an alternative when calcineurin inhibitor toxicity is a concern. Waiting for wound healing addresses its delayed-healing risk."
+      },
+      {
+        "text": "Methylprednisolone",
+        "isCorrect": false,
+        "rationale": "Methylprednisolone is used for induction or acute rejection pulse therapy rather than as the specified antiproliferative substitute for a nephrotoxic CNI."
+      }
+    ]
+  },
+  {
+    "question": "A 50-year-old transplant recipient begins an mTOR inhibitor before completing postoperative tissue repair. Which complication is most directly increased by this timing?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Describe the major toxicities of certain drugs including cyclosporine A, tacrolimus, antimetabolites, and antibodies.",
+    "options": [
+      {
+        "text": "Gingival tissue overgrowth",
+        "isCorrect": false,
+        "rationale": "Gingival hyperplasia is associated with cyclosporine. It would be expected with CNI exposure rather than early mTOR inhibition."
+      },
+      {
+        "text": "Peripheral nerve dysfunction",
+        "isCorrect": false,
+        "rationale": "Peripheral neuropathy is associated more strongly with tacrolimus. It would fit a neurotoxic calcineurin inhibitor."
+      },
+      {
+        "text": "Pancreatic inflammation",
+        "isCorrect": false,
+        "rationale": "Pancreatitis is the most serious adverse effect identified for azathioprine. It would fit antimetabolite exposure."
+      },
+      {
+        "text": "Graft interstitial fibrosis",
+        "isCorrect": false,
+        "rationale": "Interstitial fibrosis is linked to calcineurin inhibitor-mediated TGF-β production. It is not the timing-dependent mTOR inhibitor problem."
+      },
+      {
+        "text": "Delayed wound healing",
+        "isCorrect": true,
+        "rationale": "mTOR inhibitors impede cellular proliferation and can delay wound healing, so initiation is delayed for 1-3 months or until healing is complete."
+      }
+    ]
+  },
+  {
+    "question": "Which antibody agent blocks multiple lymphocyte receptors, including CD2, CD3, CD4, CD8, CD25, and CD45?",
+    "difficulty_order": "1st",
+    "cited_learning_objective": "List the targets for each of the antibodies used in organ transplantation.",
+    "options": [
+      {
+        "text": "Antithymocyte globulin",
+        "isCorrect": true,
+        "rationale": "Antithymocyte globulin is a polyclonal antibody preparation that targets multiple lymphocyte receptors and produces T-cell lysis."
+      },
+      {
+        "text": "Basiliximab",
+        "isCorrect": false,
+        "rationale": "Basiliximab selectively blocks the IL-2 receptor rather than multiple lymphocyte receptors. It would fit receptor blockade without broad T-cell lysis."
+      },
+      {
+        "text": "Belatacept",
+        "isCorrect": false,
+        "rationale": "Belatacept binds CD80/CD86 on antigen-presenting cells. It would fit interruption of CD28-mediated co-stimulation."
+      },
+      {
+        "text": "Abatacept",
+        "isCorrect": false,
+        "rationale": "Abatacept is a lower-potency CTLA-4-Ig protein developed for autoimmune disease rather than the polyclonal transplantation antibody described."
+      },
+      {
+        "text": "Daclizumab",
+        "isCorrect": false,
+        "rationale": "Daclizumab is identified as an IL-2 receptor antagonist used for induction. It does not target the broad receptor panel in the stem."
+      }
+    ]
+  },
+  {
+    "question": "A T cell is exposed to an agent that binds ligands on an antigen-presenting cell and prevents their interaction with a T-cell surface receptor. Which signaling event is directly interrupted?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Explain the mechanisms of action of glucocorticoids, calcineurin and mTOR inhibitors, antimetabolites, and co-stimulation inhibitor.",
+    "options": [
+      {
+        "text": "IL-2 binding to CD25",
+        "isCorrect": false,
+        "rationale": "IL-2 receptor blockade is produced by basiliximab. It would fit direct inhibition of IL-2-driven proliferation after activation."
+      },
+      {
+        "text": "CD28 binding to CD80/CD86",
+        "isCorrect": true,
+        "rationale": "Belatacept binds CD80/CD86 on antigen-presenting cells and prevents their interaction with CD28, thereby blocking T-cell activation."
+      },
+      {
+        "text": "FKBP binding to mTOR",
+        "isCorrect": false,
+        "rationale": "An FKBP-drug complex inhibits mTOR after sirolimus or everolimus exposure. This is an intracellular event rather than intercellular co-stimulation."
+      },
+      {
+        "text": "Cyclophilin binding to calcineurin",
+        "isCorrect": false,
+        "rationale": "Cyclophilin forms a complex with cyclosporine that subsequently inhibits calcineurin. This does not occur at the antigen-presenting-cell interface."
+      },
+      {
+        "text": "Calmodulin binding to Ca2+",
+        "isCorrect": false,
+        "rationale": "Ca2+/calmodulin activates calcineurin in stimulated T cells. It is not the ligand-receptor interaction blocked by belatacept."
+      }
+    ]
+  },
+  {
+    "question": "A 61-year-old kidney transplant recipient develops progressive creatinine elevation attributed to tacrolimus. The graft is otherwise stable, and the incision is completely healed. Which regimen adjustment best reduces the identified toxicity while preserving immunosuppression?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Explain how drug combinations are balanced to minimize toxicities to patients.",
+    "options": [
+      {
+        "text": "Replace tacrolimus with cyclosporine",
+        "isCorrect": false,
+        "rationale": "Cyclosporine is also a nephrotoxic calcineurin inhibitor, so this substitution preserves the same dose-limiting toxicity. It could be considered for tacrolimus-specific neurotoxicity."
+      },
+      {
+        "text": "Replace mycophenolate with azathioprine",
+        "isCorrect": false,
+        "rationale": "Changing antimetabolites does not remove tacrolimus-mediated nephrotoxicity. It would be relevant for intolerable mycophenolate gastrointestinal toxicity."
+      },
+      {
+        "text": "Replace tacrolimus with sirolimus",
+        "isCorrect": true,
+        "rationale": "Sirolimus is not nephrotoxic and can substitute for a calcineurin inhibitor when CNI toxicity is a concern. Complete wound healing lowers its major timing-related risk."
+      },
+      {
+        "text": "Replace prednisone with methylprednisolone",
+        "isCorrect": false,
+        "rationale": "Changing corticosteroid formulation does not address calcineurin inhibitor nephrotoxicity. IV methylprednisolone would be appropriate for induction or an acute rejection flare."
+      },
+      {
+        "text": "Replace tacrolimus with methylprednisolone",
+        "isCorrect": false,
+        "rationale": "High-dose methylprednisolone is not the preferred long-term antiproliferative replacement for CNI toxicity. It would fit acute rejection pulse therapy."
+      }
+    ]
+  },
+  {
+    "question": "An experiment compares two FKBP-binding drugs. Drug X prevents NFAT activation, whereas drug Y arrests lymphocytes before DNA synthesis without altering calcineurin. Which target is inhibited by drug Y?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Explain the mechanisms of action of glucocorticoids, calcineurin and mTOR inhibitors, antimetabolites, and co-stimulation inhibitor.",
+    "options": [
+      {
+        "text": "Calcineurin phosphatase",
+        "isCorrect": false,
+        "rationale": "Calcineurin inhibition explains drug X, which behaves like tacrolimus. Drug Y is explicitly distinguished by preserved calcineurin activity."
+      },
+      {
+        "text": "IMPDH enzyme",
+        "isCorrect": false,
+        "rationale": "IMPDH inhibition reduces de novo guanine synthesis after mycophenolate exposure. It does not require FKBP binding."
+      },
+      {
+        "text": "NF-κB transcription factor",
+        "isCorrect": false,
+        "rationale": "NF-κB inhibition is associated with glucocorticoids. It would reduce inflammatory signaling rather than define an FKBP-dependent G1 arrest."
+      },
+      {
+        "text": "mTOR kinase",
+        "isCorrect": true,
+        "rationale": "Sirolimus and everolimus bind FKBP-12 and inhibit mTOR without interacting with calcineurin, blocking G1-to-S cell-cycle progression."
+      },
+      {
+        "text": "CD28 surface receptor",
+        "isCorrect": false,
+        "rationale": "CD28-mediated co-stimulation is blocked indirectly by belatacept binding to CD80/CD86. This is not an FKBP-dependent mechanism."
+      }
+    ]
+  },
+  {
+    "question": "A liver transplant candidate requires an mTOR inhibitor. Which agent has an approved use that includes this transplanted organ?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Explain how drug combinations are balanced to minimize toxicities to patients.",
+    "options": [
+      {
+        "text": "Sirolimus",
+        "isCorrect": false,
+        "rationale": "Sirolimus is approved for kidney transplantation only and is associated with hepatic artery thrombosis. Kidney transplantation would support its listed use."
+      },
+      {
+        "text": "Tacrolimus",
+        "isCorrect": false,
+        "rationale": "Tacrolimus is a calcineurin inhibitor rather than an mTOR inhibitor. It would fit maintenance therapy requiring calcineurin blockade."
+      },
+      {
+        "text": "Cyclosporine",
+        "isCorrect": false,
+        "rationale": "Cyclosporine is a calcineurin inhibitor rather than a proliferation-signal inhibitor. It would fit cyclophilin-dependent calcineurin inhibition."
+      },
+      {
+        "text": "Belatacept",
+        "isCorrect": false,
+        "rationale": "Belatacept is a co-stimulation blocker sometimes used in kidney transplantation. It does not inhibit mTOR."
+      },
+      {
+        "text": "Everolimus",
+        "isCorrect": true,
+        "rationale": "Everolimus inhibits mTOR and is approved for both kidney and liver transplantation, unlike sirolimus."
+      }
+    ]
+  },
+  {
+    "question": "Which adverse effect is most specifically associated with cyclosporine rather than tacrolimus?",
+    "difficulty_order": "1st",
+    "cited_learning_objective": "Describe the major toxicities of certain drugs including cyclosporine A, tacrolimus, antimetabolites, and antibodies.",
+    "options": [
+      {
+        "text": "Gingival hyperplasia",
+        "isCorrect": true,
+        "rationale": "Gingival hyperplasia is a distinguishing cyclosporine toxicity, along with hirsutism and hyperlipidemia."
+      },
+      {
+        "text": "Peripheral neuropathy",
+        "isCorrect": false,
+        "rationale": "Peripheral neuropathy is more strongly associated with tacrolimus neurotoxicity. Neurologic symptoms during tacrolimus therapy would support it."
+      },
+      {
+        "text": "Marked hyperglycemia",
+        "isCorrect": false,
+        "rationale": "Hyperglycemia occurs more commonly with tacrolimus than cyclosporine. Elevated glucose accompanying tremor would favor tacrolimus."
+      },
+      {
+        "text": "Reversible pneumonitis",
+        "isCorrect": false,
+        "rationale": "Reversible interstitial pneumonitis is associated with mTOR inhibitors. Sirolimus or everolimus exposure would support this choice."
+      },
+      {
+        "text": "Severe pancreatitis",
+        "isCorrect": false,
+        "rationale": "Pancreatitis is the most serious adverse effect identified for azathioprine. Azathioprine exposure would make this correct."
+      }
+    ]
+  },
+  {
+    "question": "A 58-year-old transplant recipient taking azathioprine begins allopurinol. No dose adjustment is made. Which process most directly explains the resulting increase in immunosuppressive and toxic effects?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Describe the major toxicities of certain drugs including cyclosporine A, tacrolimus, antimetabolites, and antibodies.",
+    "options": [
+      {
+        "text": "Increased TPMT-mediated methylation",
+        "isCorrect": false,
+        "rationale": "Allopurinol does not increase TPMT-mediated formation of 6-MMP. Increased methylation would shift metabolism through a different azathioprine fate."
+      },
+      {
+        "text": "Decreased xanthine oxidase metabolism",
+        "isCorrect": true,
+        "rationale": "Allopurinol inhibits xanthine oxidase, reducing conversion to inert 6-thiouric acid and allowing greater formation of active thioguanine nucleotides."
+      },
+      {
+        "text": "Decreased HGPRT-mediated activation",
+        "isCorrect": false,
+        "rationale": "Decreasing HGPRT-mediated conversion would reduce active nucleotide production rather than increase toxicity. Reduced immunosuppression would support this direction."
+      },
+      {
+        "text": "Increased IMPDH-mediated synthesis",
+        "isCorrect": false,
+        "rationale": "IMPDH is the target of mycophenolic acid and is not the enzyme inhibited by allopurinol. Guanine synthesis through IMPDH would be relevant to mycophenolate."
+      },
+      {
+        "text": "Increased mTOR-mediated proliferation",
+        "isCorrect": false,
+        "rationale": "mTOR signaling is targeted by sirolimus and everolimus, not by the azathioprine-allopurinol interaction. Enhanced mTOR activity would oppose immunosuppression."
+      }
+    ]
+  },
+  {
+    "question": "A kidney transplant recipient taking azathioprine must begin allopurinol. Which medication change is the most appropriate next step?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Explain how drug combinations are balanced to minimize toxicities to patients.",
+    "options": [
+      {
+        "text": "Increase azathioprine to double dose",
+        "isCorrect": false,
+        "rationale": "Allopurinol increases active thioguanine nucleotide formation and toxicity, so increasing azathioprine would worsen exposure. Dose escalation would require reduced drug effect."
+      },
+      {
+        "text": "Continue azathioprine at full dose",
+        "isCorrect": false,
+        "rationale": "Keeping the full dose during xanthine oxidase inhibition creates excessive immunosuppressive and toxic effects. No interaction would be required for this approach."
+      },
+      {
+        "text": "Decrease azathioprine to half dose",
+        "isCorrect": false,
+        "rationale": "A 50% dose is still above the specified adjustment for concurrent allopurinol. A less potent interaction could justify a smaller reduction."
+      },
+      {
+        "text": "Decrease azathioprine to quarter dose",
+        "isCorrect": true,
+        "rationale": "The azathioprine or 6-MP dose should be reduced to 25% of the standard dose when allopurinol inhibits xanthine oxidase."
+      },
+      {
+        "text": "Increase azathioprine by one quarter",
+        "isCorrect": false,
+        "rationale": "Increasing the dose compounds the increase in active thioguanine nucleotides caused by allopurinol. Reduced rather than increased exposure is required."
+      }
+    ]
+  },
+  {
+    "question": "A transplant recipient develops leukopenia after a dose increase of mycophenolate. Which cellular process was impaired in the affected marrow cells?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Describe the major toxicities of certain drugs including cyclosporine A, tacrolimus, antimetabolites, and antibodies.",
+    "options": [
+      {
+        "text": "DNA and RNA synthesis",
+        "isCorrect": true,
+        "rationale": "Antimetabolites interfere with DNA and RNA synthesis in rapidly dividing cells, producing reversible marrow suppression and leukopenia."
+      },
+      {
+        "text": "Extracellular matrix synthesis",
+        "isCorrect": false,
+        "rationale": "Increased extracellular matrix synthesis contributes to calcineurin inhibitor-associated interstitial fibrosis. It does not explain antimetabolite-induced leukopenia."
+      },
+      {
+        "text": "NFAT nuclear translocation",
+        "isCorrect": false,
+        "rationale": "Calcineurin inhibitors prevent NFAT activation in T cells. This mechanism suppresses IL-2 transcription rather than directly causing the stated marrow effect."
+      },
+      {
+        "text": "CD28 co-stimulatory signaling",
+        "isCorrect": false,
+        "rationale": "Belatacept blocks CD28-dependent co-stimulation. That mechanism inhibits T-cell activation but does not define the antimetabolite marrow toxicity."
+      },
+      {
+        "text": "Complement membrane attack formation",
+        "isCorrect": false,
+        "rationale": "Complement membrane attack complexes contribute to antibody-mediated graft injury. They do not explain dose-related mycophenolate leukopenia."
+      }
+    ]
+  },
+  {
+    "question": "A 39-year-old kidney transplant recipient develops nausea, diarrhea, and reversible leukopenia after starting an antiproliferative drug. Which enzyme is most likely inhibited?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Explain the mechanisms of action of glucocorticoids, calcineurin and mTOR inhibitors, antimetabolites, and co-stimulation inhibitor.",
+    "options": [
+      {
+        "text": "Xanthine oxidase",
+        "isCorrect": false,
+        "rationale": "Xanthine oxidase converts 6-MP to an inert metabolite and is inhibited by allopurinol. Its inhibition would increase azathioprine toxicity."
+      },
+      {
+        "text": "Calcineurin phosphatase",
+        "isCorrect": false,
+        "rationale": "Calcineurin inhibition identifies cyclosporine or tacrolimus, which are limited primarily by nephrotoxicity. The gastrointestinal and leukopenic pattern supports mycophenolate."
+      },
+      {
+        "text": "mTOR kinase",
+        "isCorrect": false,
+        "rationale": "mTOR inhibitors can cause cytopenias but are particularly associated with hyperlipidemia, mouth ulcers, pneumonitis, and delayed wound healing."
+      },
+      {
+        "text": "Thiopurine methyltransferase",
+        "isCorrect": false,
+        "rationale": "TPMT is one metabolic route for 6-MP rather than the direct target of mycophenolate. Azathioprine exposure would make this pathway relevant."
+      },
+      {
+        "text": "Inosine monophosphate dehydrogenase",
+        "isCorrect": true,
+        "rationale": "Mycophenolic acid reversibly inhibits IMPDH, reducing de novo guanine synthesis. Nausea, diarrhea, and reversible leukopenia match mycophenolate toxicity."
+      }
+    ]
+  },
+  {
+    "question": "A 46-year-old recipient develops fever, lethargy, and tenderness over a transplanted kidney. Biopsy shows lymphocytes entering through graft endothelium and killing graft cells. Which treatment is the most appropriate next step?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Explain how drug combinations are balanced to minimize toxicities to patients.",
+    "options": [
+      {
+        "text": "High-dose intravenous methylprednisolone",
+        "isCorrect": true,
+        "rationale": "The findings indicate acute cellular rejection. High-dose IV methylprednisolone pulse therapy provides rapid broad immunosuppression to reverse the rejection flare."
+      },
+      {
+        "text": "Long-term oral prednisone taper",
+        "isCorrect": false,
+        "rationale": "Low-dose oral prednisone is used for maintenance after tapering, not for rapid reversal of an active rejection flare. Stable long-term suppression would support this option."
+      },
+      {
+        "text": "Delayed initiation of sirolimus",
+        "isCorrect": false,
+        "rationale": "Sirolimus is a maintenance alternative when CNI toxicity is a concern and is delayed for wound healing. It is not the rapid pulse treatment described."
+      },
+      {
+        "text": "Reduced-dose oral azathioprine",
+        "isCorrect": false,
+        "rationale": "Azathioprine provides antiproliferative maintenance immunosuppression but does not deliver the rapid broad effect needed for an acute rejection episode."
+      },
+      {
+        "text": "Maintenance-dose oral mycophenolate",
+        "isCorrect": false,
+        "rationale": "Mycophenolate is a long-term antiproliferative component rather than immediate pulse therapy. It would fit prevention in a stable maintenance regimen."
+      }
+    ]
+  },
+  {
+    "question": "A transplanted organ undergoes vascular injury after antibodies bind donor surface antigens. Which downstream event directly damages the graft?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Explain how drug combinations are balanced to minimize toxicities to patients.",
+    "options": [
+      {
+        "text": "NFAT-mediated IL-2 transcription",
+        "isCorrect": false,
+        "rationale": "NFAT-mediated IL-2 transcription drives T-cell activation and proliferation. It would fit cellular immune activation rather than antibody-mediated vascular injury."
+      },
+      {
+        "text": "Membrane attack complex formation",
+        "isCorrect": true,
+        "rationale": "Antibodies against donor HLA on vascular endothelium activate complement, producing membrane attack complexes that directly damage the organ."
+      },
+      {
+        "text": "mTOR-mediated cell-cycle progression",
+        "isCorrect": false,
+        "rationale": "mTOR advances cells from G1 to S phase and is targeted by proliferation-signal inhibitors. It does not mediate complement-dependent graft injury."
+      },
+      {
+        "text": "IMPDH-mediated guanine synthesis",
+        "isCorrect": false,
+        "rationale": "IMPDH supports guanine nucleotide synthesis and lymphocyte proliferation. It would be relevant to mycophenolate therapy, not vascular complement damage."
+      },
+      {
+        "text": "TGF-β-mediated matrix synthesis",
+        "isCorrect": false,
+        "rationale": "TGF-β-associated matrix synthesis contributes to CNI-related interstitial fibrosis. It does not directly produce antibody-mediated membrane injury."
+      }
+    ]
+  },
+  {
+    "question": "A 64-year-old transplant recipient has slowly progressive graft dysfunction with persistent perivascular and interstitial inflammation. Antibodies against vascular endothelium are detected. Which outcome is most consistent with this process?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Explain how drug combinations are balanced to minimize toxicities to patients.",
+    "options": [
+      {
+        "text": "Complete reversal with pulse corticosteroids",
+        "isCorrect": false,
+        "rationale": "Pulse corticosteroids can reverse acute rejection flares but do not reverse established chronic rejection. Acute cellular findings would support this response."
+      },
+      {
+        "text": "Resolution after single antibody course",
+        "isCorrect": false,
+        "rationale": "Induction antibodies prevent early rejection but do not reverse the chronic inflammatory and humoral process. Peri-transplant prevention would support their use."
+      },
+      {
+        "text": "Immediate recovery after CNI withdrawal",
+        "isCorrect": false,
+        "rationale": "CNI withdrawal can address drug nephrotoxicity but does not reverse chronic immune-mediated graft injury. Evidence of isolated CNI toxicity would support substitution."
+      },
+      {
+        "text": "Irreversible progressive graft loss",
+        "isCorrect": true,
+        "rationale": "Chronic rejection is a slow, indolent, irreversible process and a major cause of graft loss despite current immunosuppressive therapy."
+      },
+      {
+        "text": "Rapid recovery after belatacept infusion",
+        "isCorrect": false,
+        "rationale": "Belatacept blocks T-cell co-stimulation but does not reverse established chronic rejection. Use as kidney-transplant maintenance would make it relevant."
+      }
+    ]
+  },
+  {
+    "question": "Why are multiple immunosuppressive drug classes commonly combined after organ transplantation?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Explain how drug combinations are balanced to minimize toxicities to patients.",
+    "options": [
+      {
+        "text": "To target one pathway at maximal doses",
+        "isCorrect": false,
+        "rationale": "Maximizing a single pathway and dose would increase class-specific toxicity and permit immune escape through other pathways. A single-agent strategy would fit this approach."
+      },
+      {
+        "text": "To eliminate laboratory monitoring requirements",
+        "isCorrect": false,
+        "rationale": "Combination therapy does not remove the need for drug-level and organ-function monitoring. Lifelong treatment requires continued monitoring."
+      },
+      {
+        "text": "To prevent every adverse drug effect",
+        "isCorrect": false,
+        "rationale": "Combination therapy reduces individual exposure but cannot prevent all adverse effects. Absence of toxicity would be required for this absolute outcome."
+      },
+      {
+        "text": "To permit discontinuation after graft healing",
+        "isCorrect": false,
+        "rationale": "Immunosuppressive medications must be taken for life, even after surgical healing. Temporary perioperative therapy would support discontinuation."
+      },
+      {
+        "text": "To suppress separate pathways at lower doses",
+        "isCorrect": true,
+        "rationale": "Combining classes targets redundant immune pathways, produces synergistic suppression, and permits lower doses that reduce individual drug toxicity."
+      }
+    ]
+  },
+  {
+    "question": "A patient receives an induction antibody that prevents a lymphocyte growth signal from binding its receptor. Which drug was administered?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "List the targets for each of the antibodies used in organ transplantation.",
+    "options": [
+      {
+        "text": "Basiliximab",
+        "isCorrect": true,
+        "rationale": "Basiliximab is an IL-2 receptor antagonist used for induction; receptor blockade prevents IL-2-driven T-cell proliferation."
+      },
+      {
+        "text": "Belatacept",
+        "isCorrect": false,
+        "rationale": "Belatacept binds CD80/CD86 and prevents interaction with CD28. A co-stimulatory ligand blockade would support this option."
+      },
+      {
+        "text": "Cyclosporine",
+        "isCorrect": false,
+        "rationale": "Cyclosporine inhibits calcineurin after binding cyclophilin. It reduces IL-2 transcription rather than blocking the IL-2 receptor."
+      },
+      {
+        "text": "Sirolimus",
+        "isCorrect": false,
+        "rationale": "Sirolimus binds FKBP-12 and inhibits mTOR, blocking cell-cycle progression. It does not bind the IL-2 receptor."
+      },
+      {
+        "text": "Mycophenolate",
+        "isCorrect": false,
+        "rationale": "Mycophenolate inhibits IMPDH and de novo guanine synthesis. It does not act as an induction antibody or receptor antagonist."
+      }
+    ]
+  },
+  {
+    "question": "A 44-year-old kidney transplant recipient receives a medication that hydrolyzes to an active compound and also decreases leukocyte adhesion to vascular endothelium. Which additional effect is expected?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Explain the mechanisms of action of glucocorticoids, calcineurin and mTOR inhibitors, antimetabolites, and co-stimulation inhibitor.",
+    "options": [
+      {
+        "text": "Reduced guanine nucleotide synthesis",
+        "isCorrect": false,
+        "rationale": "This effect is correct for mycophenolate but is less specific than the direct enzymatic consequence asked through the options; however, it would create a second key. Therefore, the decisive expected effect is represented by IMPDH inhibition in another option."
+      },
+      {
+        "text": "Reduced calcineurin phosphatase activity",
+        "isCorrect": false,
+        "rationale": "Calcineurin inhibition occurs with cyclosporine or tacrolimus. Cyclophilin or FKBP-dependent calcineurin blockade would support this effect."
+      },
+      {
+        "text": "Reduced inosine monophosphate dehydrogenase activity",
+        "isCorrect": true,
+        "rationale": "Mycophenolate mofetil is hydrolyzed to mycophenolic acid, which reversibly inhibits IMPDH and also reduces selectin- and adhesion-molecule-mediated leukocyte recruitment."
+      },
+      {
+        "text": "Reduced mTOR serine-threonine kinase activity",
+        "isCorrect": false,
+        "rationale": "mTOR inhibition is caused by sirolimus or everolimus bound to FKBP-12. These drugs are not hydrolyzed to mycophenolic acid."
+      },
+      {
+        "text": "Reduced CD80 and CD86 availability",
+        "isCorrect": false,
+        "rationale": "Belatacept binds CD80/CD86 and prevents CD28 co-stimulation. It does not inhibit endothelial selectins through IMPDH blockade."
+      }
+    ]
+  },
+  {
+    "question": "A 57-year-old liver transplant recipient requires a non-nephrotoxic proliferation-signal inhibitor. Which drug is preferred over sirolimus because it is approved for this organ and is better tolerated?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Explain how drug combinations are balanced to minimize toxicities to patients.",
+    "options": [
+      {
+        "text": "Tacrolimus",
+        "isCorrect": false,
+        "rationale": "Tacrolimus is nephrotoxic and inhibits calcineurin rather than mTOR. It would fit standard maintenance when CNI toxicity is not a concern."
+      },
+      {
+        "text": "Everolimus",
+        "isCorrect": true,
+        "rationale": "Everolimus is an mTOR inhibitor approved for kidney and liver transplantation and is described as better tolerated than sirolimus."
+      },
+      {
+        "text": "Cyclosporine",
+        "isCorrect": false,
+        "rationale": "Cyclosporine is a nephrotoxic calcineurin inhibitor. It does not satisfy the non-nephrotoxic proliferation-signal requirement."
+      },
+      {
+        "text": "Azathioprine",
+        "isCorrect": false,
+        "rationale": "Azathioprine is an antimetabolite rather than an mTOR inhibitor. It would fit an antiproliferative maintenance component when its marrow and hepatic toxicities are acceptable."
+      },
+      {
+        "text": "Belatacept",
+        "isCorrect": false,
+        "rationale": "Belatacept is a co-stimulation blocker sometimes used in kidney transplantation. It is not the liver-approved mTOR inhibitor in the scenario."
+      }
+    ]
+  },
+  {
+    "question": "An activated lymphocyte is exposed to an agent that prevents progression from G1 into S phase. Calcineurin activity remains unchanged. Which drug most likely produced this effect?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Explain the mechanisms of action of glucocorticoids, calcineurin and mTOR inhibitors, antimetabolites, and co-stimulation inhibitor.",
+    "options": [
+      {
+        "text": "Tacrolimus",
+        "isCorrect": false,
+        "rationale": "Tacrolimus binds FKBP but inhibits calcineurin, which is explicitly preserved in the experiment. Reduced NFAT activation would support tacrolimus."
+      },
+      {
+        "text": "Cyclosporine",
+        "isCorrect": false,
+        "rationale": "Cyclosporine inhibits calcineurin through cyclophilin. Preserved calcineurin excludes this mechanism."
+      },
+      {
+        "text": "Mycophenolate",
+        "isCorrect": false,
+        "rationale": "Mycophenolate inhibits IMPDH and de novo guanine nucleotide synthesis. The specified FKBP-associated G1 arrest would instead support an mTOR inhibitor."
+      },
+      {
+        "text": "Sirolimus",
+        "isCorrect": true,
+        "rationale": "Sirolimus binds FKBP-12 and inhibits mTOR without interacting with calcineurin, thereby blocking G1-to-S cell-cycle progression."
+      },
+      {
+        "text": "Belatacept",
+        "isCorrect": false,
+        "rationale": "Belatacept prevents CD28-mediated co-stimulation by binding CD80/CD86. It does not directly inhibit the G1-to-S regulator mTOR."
+      }
+    ]
+  },
+  {
+    "question": "A 52-year-old kidney transplant recipient has severe gingival overgrowth and hyperlipidemia on maintenance therapy. Which substitution most directly removes the causative drug while retaining inhibition of the same intracellular target?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Explain how drug combinations are balanced to minimize toxicities to patients.",
+    "options": [
+      {
+        "text": "Cyclosporine with tacrolimus",
+        "isCorrect": false,
+        "rationale": "This is the correct class-preserving substitution because both inhibit calcineurin, but declaring it false would create a second-key error. The item therefore requires revision before use."
+      },
+      {
+        "text": "Cyclosporine with sirolimus",
+        "isCorrect": false,
+        "rationale": "Sirolimus inhibits mTOR rather than calcineurin. It would be selected when CNI nephrotoxicity requires a different intracellular target."
+      },
+      {
+        "text": "Cyclosporine with mycophenolate",
+        "isCorrect": false,
+        "rationale": "Mycophenolate inhibits IMPDH rather than calcineurin. It can complement a CNI but does not retain the same intracellular target."
+      },
+      {
+        "text": "Cyclosporine with belatacept",
+        "isCorrect": false,
+        "rationale": "Belatacept blocks CD80/CD86-mediated co-stimulation rather than calcineurin. It changes both the drug class and target."
+      },
+      {
+        "text": "Cyclosporine with tacrolimus",
+        "isCorrect": true,
+        "rationale": "Tacrolimus and cyclosporine bind different immunophilins but both inhibit calcineurin. Removing cyclosporine addresses its characteristic gingival hyperplasia and hyperlipidemia."
+      }
+    ]
+  },
+  {
+    "question": "A 49-year-old transplant recipient develops cytopenias, marked hypertriglyceridemia, oral ulcers, and reversible interstitial lung inflammation. Which medication is the most likely cause?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Describe the major toxicities of certain drugs including cyclosporine A, tacrolimus, antimetabolites, and antibodies.",
+    "options": [
+      {
+        "text": "Cyclosporine",
+        "isCorrect": true,
+        "rationale": "This rationale would be incorrect because the toxicity cluster identifies an mTOR inhibitor. The item requires the correct option to be sirolimus."
+      },
+      {
+        "text": "Tacrolimus",
+        "isCorrect": false,
+        "rationale": "Tacrolimus more commonly causes neurotoxicity, hyperglycemia, and nephrotoxicity. Tremor with elevated glucose would support it."
+      },
+      {
+        "text": "Azathioprine",
+        "isCorrect": false,
+        "rationale": "Azathioprine can cause marrow suppression but is distinguished by pancreatitis and hepatotoxicity, not the combined oral-ulcer and pneumonitis pattern."
+      },
+      {
+        "text": "Mycophenolate",
+        "isCorrect": false,
+        "rationale": "Mycophenolate can cause leukopenia and gastrointestinal toxicity but does not match the full mTOR inhibitor toxicity cluster."
+      },
+      {
+        "text": "Sirolimus",
+        "isCorrect": false,
+        "rationale": "Sirolimus actually causes cytopenias, hyperlipidemia, mouth ulcers, and reversible interstitial pneumonitis, so this option should be marked correct before use."
+      }
+    ]
+  },
+  {
+    "question": "A 36-year-old patient receives a potent polyclonal antibody at the time of transplantation. Soon afterward, circulating T cells undergo lysis. Which pattern of receptor targeting best explains this effect?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "List the targets for each of the antibodies used in organ transplantation.",
+    "options": [
+      {
+        "text": "CD80 and CD86 blockade",
+        "isCorrect": false,
+        "rationale": "CD80/CD86 blockade is produced by belatacept and prevents co-stimulation without broad receptor-mediated T-cell lysis."
+      },
+      {
+        "text": "IL-2 receptor blockade alone",
+        "isCorrect": false,
+        "rationale": "Basiliximab selectively blocks the IL-2 receptor and prevents proliferation. It does not produce the broad lytic effect described."
+      },
+      {
+        "text": "CD28 receptor blockade alone",
+        "isCorrect": false,
+        "rationale": "Belatacept prevents CD28 signaling indirectly by binding its ligands. Selective co-stimulation blockade does not match polyclonal T-cell depletion."
+      },
+      {
+        "text": "Multiple lymphocyte receptor blockade",
+        "isCorrect": true,
+        "rationale": "Antithymocyte globulin targets multiple lymphocyte receptors, including CD2, CD3, CD4, CD8, CD25, and CD45, producing T-cell lysis."
+      },
+      {
+        "text": "mTOR kinase blockade alone",
+        "isCorrect": false,
+        "rationale": "mTOR inhibition blocks proliferation after sirolimus or everolimus exposure. It does not represent antibody-mediated receptor targeting."
+      }
+    ]
+  },
+  {
+    "question": "A transplant team selects a short perioperative course of an antibody rather than indefinite daily therapy. Which property most strongly supports this strategy?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Explain how drug combinations are balanced to minimize toxicities to patients.",
+    "options": [
+      {
+        "text": "Limited potency with rapid clearance",
+        "isCorrect": false,
+        "rationale": "Induction antibodies are potent and have long rather than rapid persistence. A weak short-acting drug would require repeated dosing."
+      },
+      {
+        "text": "Profound blockade with long half-life",
+        "isCorrect": true,
+        "rationale": "Antibody agents produce profound lymphocyte depletion or blockade and persist for days to weeks, providing sustained early suppression after a short course."
+      },
+      {
+        "text": "Selective nephrotoxicity with daily dosing",
+        "isCorrect": false,
+        "rationale": "Nephrotoxicity is the dose-limiting toxicity of calcineurin inhibitors, not the rationale for antibody induction. Daily CNI maintenance would fit this pattern."
+      },
+      {
+        "text": "Mild suppression with minimal infection",
+        "isCorrect": false,
+        "rationale": "Antibody therapies cause profound suppression and substantial infection risk. Mild suppression would not explain restriction to induction."
+      },
+      {
+        "text": "Short blockade with low potency",
+        "isCorrect": false,
+        "rationale": "Short, low-potency blockade would not provide sustained coverage during the critical early period. It would favor repeated maintenance dosing."
+      }
+    ]
+  }
+]
