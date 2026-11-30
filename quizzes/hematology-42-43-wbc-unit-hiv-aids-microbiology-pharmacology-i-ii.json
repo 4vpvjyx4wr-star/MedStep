@@ -1,0 +1,962 @@
+[
+  {
+    "question": "Which viral protein mediates fusion of the viral envelope with the host-cell membrane?",
+    "difficulty_order": "1st",
+    "cited_learning_objective": "Describe the life cycle and pathogenesis of HIV",
+    "options": [
+      {
+        "text": "gp41",
+        "isCorrect": true,
+        "rationale": "gp41 mediates fusion of the viral envelope with the host-cell membrane after receptor and coreceptor engagement."
+      },
+      {
+        "text": "gp120",
+        "isCorrect": false,
+        "rationale": "gp120 mediates attachment to CD4 and either CCR5 or CXCR4. It would be correct if the stem asked about receptor binding."
+      },
+      {
+        "text": "p24",
+        "isCorrect": false,
+        "rationale": "p24 forms the viral capsid. It would be correct if the stem asked for the capsid protein or antigen detected by combination screening."
+      },
+      {
+        "text": "p17",
+        "isCorrect": false,
+        "rationale": "p17 is the viral matrix protein. It would be correct if the stem asked for the structural protein forming the matrix."
+      },
+      {
+        "text": "p7",
+        "isCorrect": false,
+        "rationale": "p7 is the nucleocapsid protein associated with viral RNA. It would be correct if the stem asked about the nucleocapsid."
+      }
+    ]
+  },
+  {
+    "question": "Which antiretroviral class prevents viral DNA strand transfer into the host chromosome?",
+    "difficulty_order": "1st",
+    "cited_learning_objective": "Identify targets of antiretroviral therapy",
+    "options": [
+      {
+        "text": "Protease inhibitors",
+        "isCorrect": false,
+        "rationale": "Protease inhibitors prevent cleavage of Gag and Gag-Pol polyproteins. They would be correct if the stem described defective virion maturation."
+      },
+      {
+        "text": "Integrase inhibitors",
+        "isCorrect": true,
+        "rationale": "Integrase strand transfer inhibitors block incorporation of viral DNA into host DNA, preventing formation of an integrated provirus."
+      },
+      {
+        "text": "Capsid inhibitors",
+        "isCorrect": false,
+        "rationale": "Capsid inhibitors disrupt capsid-dependent processes such as uncoating, nuclear import, assembly, and maturation. They do not specifically block strand transfer."
+      },
+      {
+        "text": "Fusion inhibitors",
+        "isCorrect": false,
+        "rationale": "Fusion inhibitors block gp41-mediated membrane fusion. They would be correct if the targeted event occurred during viral entry."
+      },
+      {
+        "text": "Attachment inhibitors",
+        "isCorrect": false,
+        "rationale": "Attachment inhibitors interfere with gp120, CD4, or CCR5-dependent entry. They would be correct if the stem described receptor engagement."
+      }
+    ]
+  },
+  {
+    "question": "Which laboratory method is used to monitor the immune-system status of a patient with HIV?",
+    "difficulty_order": "1st",
+    "cited_learning_objective": "Describe the monitoring and treatment management of HIV+ patients",
+    "options": [
+      {
+        "text": "Antibody differentiation immunoassay",
+        "isCorrect": false,
+        "rationale": "The differentiation assay distinguishes HIV-1 from HIV-2 antibodies after a reactive combination assay. It does not quantify immune-cell status."
+      },
+      {
+        "text": "Quantitative RNA amplification",
+        "isCorrect": false,
+        "rationale": "Quantitative RNA amplification determines viral load. It would be correct if the stem asked how much circulating virus is present."
+      },
+      {
+        "text": "CD4 flow cytometry",
+        "isCorrect": true,
+        "rationale": "Flow cytometry quantifies CD4 T cells and therefore monitors the immune-system status and opportunistic-disease risk of a patient with HIV."
+      },
+      {
+        "text": "Proviral DNA amplification",
+        "isCorrect": false,
+        "rationale": "Proviral DNA amplification detects viral DNA incorporated into the host chromosome. It does not provide the CD4 T-cell count."
+      },
+      {
+        "text": "Combination antigen immunoassay",
+        "isCorrect": false,
+        "rationale": "The combination assay is used for screening by detecting p24 antigen and HIV-1/2 antibodies. It does not monitor immune recovery."
+      }
+    ]
+  },
+  {
+    "question": "Which finding independently satisfies the immunologic criterion for AIDS in a patient with confirmed HIV infection?",
+    "difficulty_order": "1st",
+    "cited_learning_objective": "Define the diagnostic criteria of AIDS",
+    "options": [
+      {
+        "text": "CD4 count below 500 cells/µL",
+        "isCorrect": false,
+        "rationale": "A count below 500 cells/µL can accompany HIV-related immune decline but does not independently meet the stated AIDS threshold."
+      },
+      {
+        "text": "Viral load above 200 copies/mL",
+        "isCorrect": false,
+        "rationale": "A viral load above 200 copies/mL indicates lack of viral suppression, not the immunologic criterion for AIDS."
+      },
+      {
+        "text": "CD4 count below 250 cells/µL",
+        "isCorrect": false,
+        "rationale": "A count at or below 250 cells/µL can trigger conditional Coccidioides prophylaxis, but it does not independently establish AIDS."
+      },
+      {
+        "text": "CD4 count below 200 cells/µL",
+        "isCorrect": true,
+        "rationale": "Confirmed HIV infection with a CD4 T-cell count below 200 cells/µL meets the immunologic diagnostic criterion for AIDS."
+      },
+      {
+        "text": "Viral load below 200 copies/mL",
+        "isCorrect": false,
+        "rationale": "A viral load below 200 copies/mL represents viral suppression. It does not establish advanced immunodeficiency."
+      }
+    ]
+  },
+  {
+    "question": "A nucleotide analog is phosphorylated intracellularly and incorporated into newly synthesized viral DNA. Which molecular consequence directly stops further elongation?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Explain the molecular pharmacology of major drugs for treating HIV/AIDS",
+    "options": [
+      {
+        "text": "Allosteric polymerase distortion",
+        "isCorrect": false,
+        "rationale": "Allosteric polymerase inhibition is the mechanism of NNRTIs. It would be correct if the drug bound reverse transcriptase without incorporation or phosphorylation."
+      },
+      {
+        "text": "Viral capsid destabilization",
+        "isCorrect": false,
+        "rationale": "Capsid disruption is associated with lenacapavir. It would be correct if the drug bound the interface between p24 capsid subunits."
+      },
+      {
+        "text": "Proviral strand-transfer inhibition",
+        "isCorrect": false,
+        "rationale": "Strand-transfer inhibition is produced by integrase inhibitors. It would be correct if viral DNA had been synthesized but could not integrate."
+      },
+      {
+        "text": "Polyprotein cleavage inhibition",
+        "isCorrect": false,
+        "rationale": "Polyprotein cleavage inhibition is caused by protease inhibitors. It would be correct if the resulting particles were immature and noninfectious."
+      },
+      {
+        "text": "DNA chain termination",
+        "isCorrect": true,
+        "rationale": "NRTIs lack the 3'-hydroxyl group required for continued DNA elongation, so their incorporation produces premature chain termination."
+      }
+    ]
+  },
+  {
+    "question": "A newly diagnosed patient has no identified resistance and requires initial combination therapy. Which regimen structure is preferred?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Describe the initial combination of antiretroviral regimens for pharmacological management of HIV/AIDS",
+    "options": [
+      {
+        "text": "Two NRTIs plus one integrase inhibitor",
+        "isCorrect": true,
+        "rationale": "The preferred initial structure is a two-NRTI backbone plus an integrase strand transfer inhibitor as the anchor drug."
+      },
+      {
+        "text": "Two NNRTIs plus one integrase inhibitor",
+        "isCorrect": false,
+        "rationale": "NNRTIs do not replace the standard two-NRTI backbone. This combination would omit the backbone used in preferred initial regimens."
+      },
+      {
+        "text": "Two protease inhibitors plus one NRTI",
+        "isCorrect": false,
+        "rationale": "Initial therapy does not use two protease inhibitors with a single NRTI. A PI-based alternative uses one boosted PI plus two NRTIs."
+      },
+      {
+        "text": "One NRTI plus two attachment inhibitors",
+        "isCorrect": false,
+        "rationale": "Attachment inhibitors are salvage agents for drug-resistant infection rather than routine initial anchors. This regimen also lacks the two-NRTI backbone."
+      },
+      {
+        "text": "One NNRTI plus two protease inhibitors",
+        "isCorrect": false,
+        "rationale": "This regimen lacks the standard NRTI backbone and duplicates PI-class exposure. An NNRTI alternative uses one NNRTI plus two NRTIs."
+      }
+    ]
+  },
+  {
+    "question": "A viral enzyme remains active after exposure to a drug that neither requires phosphorylation nor competes with nucleotide substrates. Which drug class was administered?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Recognize and differentiate among the major classes of HIV/AIDS medications, including NRTIs, NNRTIs, PIs, INSTIs, attachment and fusion inhibitors",
+    "options": [
+      {
+        "text": "Nucleoside analog inhibitors",
+        "isCorrect": false,
+        "rationale": "NRTIs require intracellular phosphorylation and compete through incorporation into viral DNA. Those properties contradict the described drug."
+      },
+      {
+        "text": "Nonnucleoside allosteric inhibitors",
+        "isCorrect": true,
+        "rationale": "NNRTIs bind directly to HIV-1 reverse transcriptase at an allosteric site and require neither phosphorylation nor substrate competition."
+      },
+      {
+        "text": "Integrase strand inhibitors",
+        "isCorrect": false,
+        "rationale": "Integrase inhibitors block strand transfer rather than allosterically inhibiting reverse transcriptase. They would fit failure of viral DNA integration."
+      },
+      {
+        "text": "Viral protease inhibitors",
+        "isCorrect": false,
+        "rationale": "Protease inhibitors prevent polyprotein processing. They would fit production of immature, noninfectious particles rather than direct polymerase inhibition."
+      },
+      {
+        "text": "Viral capsid inhibitors",
+        "isCorrect": false,
+        "rationale": "Capsid inhibitors bind p24 interfaces and affect several capsid-dependent stages. They do not allosterically inhibit reverse transcriptase."
+      }
+    ]
+  },
+  {
+    "question": "Viral DNA synthesis is completed normally, but the resulting DNA cannot become a stable provirus. Which viral activity has most likely been inhibited?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Describe the life cycle and pathogenesis of HIV",
+    "options": [
+      {
+        "text": "Reverse transcriptase activity",
+        "isCorrect": false,
+        "rationale": "Reverse transcriptase produces viral DNA from the RNA genome. Its inhibition would prevent completion of viral DNA synthesis."
+      },
+      {
+        "text": "Host polymerase activity",
+        "isCorrect": false,
+        "rationale": "Host polymerase transcribes viral DNA after integration. It would become relevant after a provirus had already formed."
+      },
+      {
+        "text": "Integrase strand-transfer activity",
+        "isCorrect": true,
+        "rationale": "Integrase inserts completed viral DNA into the host chromosome. Blocking strand transfer prevents stable provirus formation."
+      },
+      {
+        "text": "Viral protease activity",
+        "isCorrect": false,
+        "rationale": "Protease acts during virion maturation by cleaving polyproteins. It does not insert viral DNA into host chromosomes."
+      },
+      {
+        "text": "Viral fusion activity",
+        "isCorrect": false,
+        "rationale": "Fusion occurs before uncoating and reverse transcription. Successful viral DNA synthesis shows that entry has already occurred."
+      }
+    ]
+  },
+  {
+    "question": "A patient receives a protease inhibitor with ritonavir. Which pharmacologic effect explains the purpose of the added drug?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Explain the molecular pharmacology of major drugs for treating HIV/AIDS",
+    "options": [
+      {
+        "text": "Increased renal drug elimination",
+        "isCorrect": false,
+        "rationale": "Increasing elimination would reduce PI exposure and defeat the purpose of boosting. Ritonavir instead slows metabolic clearance."
+      },
+      {
+        "text": "Enhanced intracellular drug phosphorylation",
+        "isCorrect": false,
+        "rationale": "Intracellular phosphorylation activates NRTIs, not protease inhibitors. Ritonavir does not boost PIs through phosphorylation."
+      },
+      {
+        "text": "Blocked viral coreceptor switching",
+        "isCorrect": false,
+        "rationale": "Coreceptor interactions are targeted by entry inhibitors such as maraviroc. Ritonavir does not prevent viral tropism changes."
+      },
+      {
+        "text": "Reduced CYP3A4 drug metabolism",
+        "isCorrect": true,
+        "rationale": "Ritonavir inhibits CYP3A4, reducing PI metabolism and increasing the concentration of the coadministered protease inhibitor."
+      },
+      {
+        "text": "Accelerated viral polyprotein cleavage",
+        "isCorrect": false,
+        "rationale": "Protease inhibitors are intended to prevent, not accelerate, viral polyprotein cleavage. Ritonavir enhances their exposure through CYP3A4 inhibition."
+      }
+    ]
+  },
+  {
+    "question": "A patient is being considered for a host-coreceptor antagonist. Which baseline study determines whether the targeted entry pathway is used by the patient's virus?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Describe the monitoring and treatment management of HIV+ patients",
+    "options": [
+      {
+        "text": "HLA-B5701 testing",
+        "isCorrect": false,
+        "rationale": "HLA-B5701 testing estimates abacavir hypersensitivity risk. It would be required before selecting abacavir, not a CCR5 antagonist."
+      },
+      {
+        "text": "Quantitative RNA testing",
+        "isCorrect": false,
+        "rationale": "Quantitative RNA testing measures viral load but does not identify which coreceptor the virus uses for entry."
+      },
+      {
+        "text": "CD4 flow cytometry",
+        "isCorrect": false,
+        "rationale": "CD4 flow cytometry stages immune impairment. It does not distinguish CCR5-tropic from CXCR4-using virus."
+      },
+      {
+        "text": "Drug-resistance genotyping",
+        "isCorrect": false,
+        "rationale": "Resistance testing guides regimen selection but does not replace the specific assessment of viral coreceptor usage."
+      },
+      {
+        "text": "Viral tropism testing",
+        "isCorrect": true,
+        "rationale": "Tropism testing is required when considering maraviroc because the drug blocks CCR5 and is inactive against CXCR4-using strains."
+      }
+    ]
+  },
+  {
+    "question": "An NRTI regimen contains emtricitabine. Which additional agent should be excluded because the two drugs are functionally redundant and select for the same resistance mutation?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Recognize and differentiate among the major classes of HIV/AIDS medications, including NRTIs, NNRTIs, PIs, INSTIs, attachment and fusion inhibitors",
+    "options": [
+      {
+        "text": "Lamivudine",
+        "isCorrect": true,
+        "rationale": "Emtricitabine and lamivudine are functionally redundant cytidine analogs and select for the same M184V/I resistance mutation."
+      },
+      {
+        "text": "Abacavir",
+        "isCorrect": false,
+        "rationale": "Abacavir is an NRTI but is not identified as functionally redundant with emtricitabine. Its major selection issue is HLA-B5701-associated hypersensitivity."
+      },
+      {
+        "text": "Zidovudine",
+        "isCorrect": false,
+        "rationale": "Zidovudine is a distinct NRTI associated with anemia and neutropenia. It is not the paired cytidine analog prohibited with emtricitabine."
+      },
+      {
+        "text": "Tenofovir",
+        "isCorrect": false,
+        "rationale": "Tenofovir is routinely paired with emtricitabine in treatment and prevention regimens. It is not redundant with emtricitabine."
+      },
+      {
+        "text": "Dolutegravir",
+        "isCorrect": false,
+        "rationale": "Dolutegravir is an integrase inhibitor rather than a redundant NRTI. It can serve as the anchor with an NRTI backbone."
+      }
+    ]
+  },
+  {
+    "question": "A screening combination assay is reactive, but the subsequent antibody differentiation assay detects neither HIV-1 nor HIV-2 antibody. Which test should be performed next?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Determine the most appropriate diagnostic tools for determining HIV status",
+    "options": [
+      {
+        "text": "Repeat differentiation immunoassay",
+        "isCorrect": false,
+        "rationale": "Repeating the same antibody test does not resolve possible acute infection after an indeterminate differentiation result. Viral nucleic acid detection is required."
+      },
+      {
+        "text": "HIV nucleic acid testing",
+        "isCorrect": true,
+        "rationale": "A reactive combination assay followed by a negative differentiation assay is resolved with nucleic acid testing for HIV-1, HIV-2, both, or neither."
+      },
+      {
+        "text": "CD4 flow cytometry",
+        "isCorrect": false,
+        "rationale": "CD4 flow cytometry monitors immune status after infection is established. It does not confirm the presence of HIV in this algorithm."
+      },
+      {
+        "text": "HLA-B5701 genotyping",
+        "isCorrect": false,
+        "rationale": "HLA-B*5701 testing is used before abacavir administration. It does not resolve discordant HIV screening results."
+      },
+      {
+        "text": "Viral tropism testing",
+        "isCorrect": false,
+        "rationale": "Tropism testing is used when considering maraviroc. It is not the confirmatory step after discordant screening and differentiation assays."
+      }
+    ]
+  },
+  {
+    "question": "A patient begins effective therapy and subsequently has an increasing CD4 T-cell count with reduced susceptibility to latent-pathogen reactivation. Which process best accounts for this change?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Describe the monitoring and treatment management of HIV+ patients",
+    "options": [
+      {
+        "text": "Viral coreceptor switching",
+        "isCorrect": false,
+        "rationale": "Coreceptor switching can cause failure of CCR5-directed therapy. It does not explain rising CD4 counts and restored protection."
+      },
+      {
+        "text": "Proviral genome eradication",
+        "isCorrect": false,
+        "rationale": "Integrated proviral reservoirs make eradication difficult despite potent therapy. Viral suppression does not remove all proviral DNA."
+      },
+      {
+        "text": "Immune reconstitution",
+        "isCorrect": true,
+        "rationale": "Effective ART permits immune reconstitution, demonstrated by recovery of CD4 T cells and renewed protection from opportunistic and latent pathogens."
+      },
+      {
+        "text": "Capsid antigen conversion",
+        "isCorrect": false,
+        "rationale": "Changes in capsid antigen detection do not define restoration of cellular immunity. The described functional recovery follows CD4 reconstitution."
+      },
+      {
+        "text": "Antibody differentiation",
+        "isCorrect": false,
+        "rationale": "Antibody differentiation distinguishes HIV-1 from HIV-2 during diagnosis. It does not produce recovery of CD4-mediated protection."
+      }
+    ]
+  },
+  {
+    "question": "A viral particle buds successfully but remains noninfectious because its structural and functional proteins retain precursor conformations. Which drug class produces this effect?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Identify targets of antiretroviral therapy",
+    "options": [
+      {
+        "text": "NRTI agents",
+        "isCorrect": false,
+        "rationale": "NRTIs terminate viral DNA synthesis before integration. They do not directly prevent maturation of an already budded particle."
+      },
+      {
+        "text": "NNRTI agents",
+        "isCorrect": false,
+        "rationale": "NNRTIs allosterically inhibit reverse transcriptase. They would impair DNA synthesis rather than polyprotein processing."
+      },
+      {
+        "text": "Integrase inhibitor agents",
+        "isCorrect": false,
+        "rationale": "Integrase inhibitors block insertion of viral DNA into the host genome. They do not directly alter protein maturation after budding."
+      },
+      {
+        "text": "Protease inhibitor agents",
+        "isCorrect": true,
+        "rationale": "Protease inhibitors prevent cleavage of Gag and Gag-Pol precursors, producing immature, noninfectious viral particles."
+      },
+      {
+        "text": "Attachment inhibitor agents",
+        "isCorrect": false,
+        "rationale": "Attachment inhibitors block receptor engagement at entry. They do not prevent maturation of particles that have already budded."
+      }
+    ]
+  },
+  {
+    "question": "A medication binds the interface between p24 subunits and impairs nuclear import, uncoating, assembly, and formation of mature particles. Which agent has this mechanism?",
+    "difficulty_order": "2nd",
+    "cited_learning_objective": "Explain the molecular pharmacology of major drugs for treating HIV/AIDS",
+    "options": [
+      {
+        "text": "Maraviroc",
+        "isCorrect": false,
+        "rationale": "Maraviroc binds host CCR5 and prevents entry of CCR5-tropic virus. It does not bind p24 capsid subunits."
+      },
+      {
+        "text": "Fostemsavir",
+        "isCorrect": false,
+        "rationale": "Fostemsavir is converted to temsavir, which binds gp120 and prevents interaction with CD4. It does not target the capsid."
+      },
+      {
+        "text": "Ibalizumab",
+        "isCorrect": false,
+        "rationale": "Ibalizumab binds domain 2 of CD4 and prevents entry-related conformational changes. It does not disrupt capsid-dependent stages."
+      },
+      {
+        "text": "Enfuvirtide",
+        "isCorrect": false,
+        "rationale": "Enfuvirtide binds gp41 and blocks membrane fusion. It would be correct if HR1-HR2 interaction were the affected process."
+      },
+      {
+        "text": "Lenacapavir",
+        "isCorrect": true,
+        "rationale": "Lenacapavir binds the interface between p24 capsid subunits and interferes with multiple capsid-dependent stages of replication."
+      }
+    ]
+  },
+  {
+    "question": "A 24-year-old woman has a newly reactive HIV test and no symptoms. Her CD4 count is 540 cells/µL [500-1500 cells/µL], and resistance testing identifies no relevant mutations. Which regimen is the most appropriate initial therapy?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Describe the initial combination of antiretroviral regimens for pharmacological management of HIV/AIDS",
+    "options": [
+      {
+        "text": "Dolutegravir, tenofovir alafenamide, and emtricitabine",
+        "isCorrect": true,
+        "rationale": "This regimen combines the preferred integrase-inhibitor anchor with a two-NRTI backbone and is appropriate at the time of diagnosis."
+      },
+      {
+        "text": "Darunavir, ritonavir, and maraviroc",
+        "isCorrect": false,
+        "rationale": "This lacks the standard two-NRTI backbone and adds a salvage entry inhibitor without an indication. Darunavir-based initial therapy would include boosting plus two NRTIs when integrase resistance is a concern."
+      },
+      {
+        "text": "Fostemsavir, ibalizumab, and maraviroc",
+        "isCorrect": false,
+        "rationale": "These entry-directed agents are used for drug-resistant infection rather than routine initial therapy. They would be considered in a salvage setting."
+      },
+      {
+        "text": "Emtricitabine, lamivudine, and tenofovir",
+        "isCorrect": false,
+        "rationale": "Emtricitabine and lamivudine should not be combined because they are functionally redundant, and this regimen lacks an anchor drug."
+      },
+      {
+        "text": "Rilpivirine, enfuvirtide, and lenacapavir",
+        "isCorrect": false,
+        "rationale": "This is not a preferred initial regimen and lacks the conventional two-NRTI backbone. Enfuvirtide was also discontinued and was reserved for resistant infection."
+      }
+    ]
+  },
+  {
+    "question": "A 38-year-old man with HIV has dry cough, fever, and exertional dyspnea. His CD4 count is 170 cells/µL [500-1500 cells/µL], and chest imaging shows diffuse bilateral ground-glass opacities. Which treatment is most appropriate?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Given a CD4 T cell count and/or clinical presentation, list the most common opportunistic infections observed in HIV+ patients",
+    "options": [
+      {
+        "text": "Fluconazole plus itraconazole",
+        "isCorrect": false,
+        "rationale": "Azoles are used for selected fungal infections such as coccidioidomycosis or histoplasmosis. They do not match the treatment given for this diffuse interstitial pneumonia."
+      },
+      {
+        "text": "TMP-SMX plus glucocorticoid",
+        "isCorrect": true,
+        "rationale": "The low CD4 count, dry cough, exertional dyspnea, and bilateral ground-glass opacities identify Pneumocystis pneumonia, treated with TMP-SMX plus a glucocorticoid."
+      },
+      {
+        "text": "Azithromycin plus ethambutol",
+        "isCorrect": false,
+        "rationale": "This combination treats active Mycobacterium avium complex disease, which more often causes systemic symptoms at very low CD4 counts."
+      },
+      {
+        "text": "Amphotericin plus flucytosine",
+        "isCorrect": false,
+        "rationale": "Amphotericin B plus flucytosine is induction therapy for cryptococcal meningitis. It would fit headache, fever, and evidence of encapsulated yeast."
+      },
+      {
+        "text": "Sulfadiazine plus pyrimethamine",
+        "isCorrect": false,
+        "rationale": "This combination treats cerebral toxoplasmosis. It would fit neurologic symptoms with multiple ring-enhancing brain lesions."
+      }
+    ]
+  },
+  {
+    "question": "A 31-year-old woman with HIV has a CD4 count of 92 cells/µL [500-1500 cells/µL]. She has positive anti-Toxoplasma IgG but no neurologic symptoms. Which preventive medication should be started?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Given a CD4 T cell count and other factors, identify the recommended prophylactic treatment against Toxoplasma gondii",
+    "options": [
+      {
+        "text": "Fluconazole",
+        "isCorrect": false,
+        "rationale": "Fluconazole is used for selected fungal prophylaxis, including serum antigen-positive cryptococcal infection without meningitis. It does not prevent toxoplasmosis."
+      },
+      {
+        "text": "Itraconazole",
+        "isCorrect": false,
+        "rationale": "Itraconazole prophylaxis is used for Histoplasma exposure in an endemic area at the specified CD4 threshold. Positive Toxoplasma serology calls for another agent."
+      },
+      {
+        "text": "TMP-SMX",
+        "isCorrect": true,
+        "rationale": "A CD4 count at or below 100 cells/µL plus positive Toxoplasma IgG indicates latent infection requiring TMP-SMX prophylaxis."
+      },
+      {
+        "text": "Azithromycin",
+        "isCorrect": false,
+        "rationale": "Azithromycin prophylaxis targets Mycobacterium avium complex when CD4 cells are at or below 50 cells/µL and ART cannot be started."
+      },
+      {
+        "text": "Clarithromycin",
+        "isCorrect": false,
+        "rationale": "Clarithromycin is another option for Mycobacterium avium complex prophylaxis when ART is delayed. It is not the indicated Toxoplasma prophylactic drug."
+      }
+    ]
+  },
+  {
+    "question": "A 46-year-old man with HIV has a CD4 count of 88 cells/µL [500-1500 cells/µL]. Serum cryptococcal antigen is positive, but CSF antigen and culture are negative. Which management is most appropriate?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Given a CD4 T cell count and other factors, identify the recommended prophylactic treatment against Cryptococcus neoformans",
+    "options": [
+      {
+        "text": "Observe without antifungal therapy",
+        "isCorrect": false,
+        "rationale": "Positive serum antigen at this CD4 count indicates a risk requiring prophylaxis. Observation would fail to prevent progression despite negative CSF studies."
+      },
+      {
+        "text": "Begin amphotericin plus flucytosine",
+        "isCorrect": false,
+        "rationale": "This is induction therapy for active cryptococcal meningitis. It would be correct if CSF antigen or culture demonstrated CNS infection."
+      },
+      {
+        "text": "Begin itraconazole prophylaxis",
+        "isCorrect": false,
+        "rationale": "Itraconazole prophylaxis is directed against Histoplasma in endemic areas. It is not the specified preventive therapy for serum antigen-positive cryptococcal infection."
+      },
+      {
+        "text": "Begin fluconazole prophylaxis",
+        "isCorrect": true,
+        "rationale": "A CD4 count at or below 100 cells/µL, positive serum cryptococcal antigen, and negative CSF evaluation indicate fluconazole prophylaxis rather than meningitis treatment."
+      },
+      {
+        "text": "Begin TMP-SMX prophylaxis",
+        "isCorrect": false,
+        "rationale": "TMP-SMX prevents Pneumocystis and qualifying Toxoplasma infection. It does not provide the indicated cryptococcal prophylaxis."
+      }
+    ]
+  },
+  {
+    "question": "A 42-year-old man with HIV has a CD4 count of 44 cells/µL [500-1500 cells/µL]. He can start effective antiretroviral therapy today and has no symptoms of infection. Which approach to Mycobacterium avium complex prophylaxis is recommended?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Given a CD4 T cell count and other factors, identify the recommended prophylactic treatment against Mycobacterium avium complex",
+    "options": [
+      {
+        "text": "Start azithromycin immediately",
+        "isCorrect": false,
+        "rationale": "Azithromycin prophylaxis is used when the CD4 count is at or below 50 cells/µL and ART cannot be started. Immediate ART removes that indication."
+      },
+      {
+        "text": "Start clarithromycin immediately",
+        "isCorrect": false,
+        "rationale": "Clarithromycin is an alternative prophylactic macrolide when ART is delayed. It is unnecessary when effective ART begins promptly."
+      },
+      {
+        "text": "Start ethambutol immediately",
+        "isCorrect": false,
+        "rationale": "Ethambutol is combined with a macrolide to treat active Mycobacterium avium complex disease. It is not the listed primary prophylactic strategy."
+      },
+      {
+        "text": "Start dual macrolide therapy",
+        "isCorrect": false,
+        "rationale": "Dual macrolide therapy is not the recommended prophylactic approach. A single macrolide is used only when ART cannot be initiated."
+      },
+      {
+        "text": "Withhold prophylaxis",
+        "isCorrect": true,
+        "rationale": "Primary prophylaxis is not indicated when a patient with a CD4 count at or below 50 cells/µL can promptly begin effective ART."
+      }
+    ]
+  },
+  {
+    "question": "A 35-year-old woman with HIV lives in Arizona. Her CD4 count is 230 cells/µL [500-1500 cells/µL], anti-Coccidioides IgG is positive, and she has no symptoms. Which management is most appropriate?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Given a CD4 T cell count and other factors, identify the recommended prophylactic treatment against Coccidioides spp.",
+    "options": [
+      {
+        "text": "Begin fluconazole prophylaxis",
+        "isCorrect": true,
+        "rationale": "A CD4 count at or below 250 cells/µL, residence in an endemic southwestern area, and positive serology meet the criteria for fluconazole prophylaxis."
+      },
+      {
+        "text": "Begin itraconazole prophylaxis",
+        "isCorrect": false,
+        "rationale": "Itraconazole prophylaxis is specified for Histoplasma exposure in an endemic region at a CD4 count at or below 150 cells/µL."
+      },
+      {
+        "text": "Begin TMP-SMX prophylaxis",
+        "isCorrect": false,
+        "rationale": "TMP-SMX prevents Pneumocystis at a lower CD4 threshold and Toxoplasma with positive serology. It does not provide the indicated Coccidioides prophylaxis."
+      },
+      {
+        "text": "Begin azithromycin prophylaxis",
+        "isCorrect": false,
+        "rationale": "Azithromycin prophylaxis targets Mycobacterium avium complex when ART is delayed and the CD4 count is at or below 50 cells/µL."
+      },
+      {
+        "text": "Defer prophylaxis completely",
+        "isCorrect": false,
+        "rationale": "Deferral would be appropriate without the required geographic and serologic factors. This patient satisfies both additional criteria."
+      }
+    ]
+  },
+  {
+    "question": "A 40-year-old man with HIV develops headache and seizures. His CD4 count is 70 cells/µL [500-1500 cells/µL], anti-Toxoplasma IgG is positive, and MRI shows multiple ring-enhancing lesions. Which diagnosis is most likely?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Identify the most likely opportunistic infection given a clinical case",
+    "options": [
+      {
+        "text": "Primary CNS lymphoma",
+        "isCorrect": false,
+        "rationale": "CNS lymphoma is associated with a singular ring-enhancing lesion. It would be favored if imaging showed one lesion rather than multiple lesions."
+      },
+      {
+        "text": "Toxoplasma encephalitis",
+        "isCorrect": true,
+        "rationale": "Severe CD4 depletion, positive latent-infection serology, neurologic symptoms, and multiple ring-enhancing lesions identify reactivated cerebral toxoplasmosis."
+      },
+      {
+        "text": "Progressive multifocal leukoencephalopathy",
+        "isCorrect": false,
+        "rationale": "PML produces non-enhancing demyelinating lesions rather than multiple ring-enhancing abscesses. It would fit weakness, visual changes, or ataxia with non-enhancing lesions."
+      },
+      {
+        "text": "Cryptococcal meningitis",
+        "isCorrect": false,
+        "rationale": "Cryptococcal meningitis can cause headache and severe neurologic disease but is associated with encapsulated yeast and soap-bubble lesions, not this imaging-serology combination."
+      },
+      {
+        "text": "HIV-associated dementia",
+        "isCorrect": false,
+        "rationale": "HIV-associated dementia is associated with cerebral atrophy and deficits in attention, concentration, and memory rather than multiple enhancing masses."
+      }
+    ]
+  },
+  {
+    "question": "A 39-year-old woman with advanced HIV has progressive weakness, visual changes, and gait incoordination. MRI shows multifocal non-enhancing areas of demyelination. Which pathogen is responsible?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Identify the most likely opportunistic infection given a clinical case",
+    "options": [
+      {
+        "text": "Epstein-Barr virus",
+        "isCorrect": false,
+        "rationale": "EBV can cause CNS lymphoma, which is associated with a singular ring-enhancing lesion. It does not produce the described multifocal non-enhancing demyelination."
+      },
+      {
+        "text": "Cytomegalovirus",
+        "isCorrect": false,
+        "rationale": "CMV can cause encephalitis and retinitis, with findings such as ventricular enlargement, micronodules, or fluffy retinal lesions. It does not cause this classic demyelinating pattern."
+      },
+      {
+        "text": "JC polyomavirus",
+        "isCorrect": true,
+        "rationale": "Reactivation of JC polyomavirus causes progressive multifocal leukoencephalopathy, characterized by neurologic deficits and non-enhancing demyelinating lesions."
+      },
+      {
+        "text": "Herpes simplex virus",
+        "isCorrect": false,
+        "rationale": "HSV in advanced HIV is associated with chronic ulcers or deeper-organ disease. It does not match multifocal non-enhancing demyelination."
+      },
+      {
+        "text": "Human herpesvirus eight",
+        "isCorrect": false,
+        "rationale": "HHV-8 causes Kaposi sarcoma with red, purple, or brown vascular lesions. It does not cause the described white-matter disease."
+      }
+    ]
+  },
+  {
+    "question": "A 52-year-old man with HIV reports fever, weight loss, night sweats, cough, and diarrhea. His CD4 count is 125 cells/µL [500-1500 cells/µL], and biopsy shows oval yeast within macrophages. Which pathogen is most likely?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Given a CD4 T cell count and/or clinical presentation, list the most common opportunistic infections observed in HIV+ patients",
+    "options": [
+      {
+        "text": "Coccidioides species",
+        "isCorrect": false,
+        "rationale": "Coccidioides forms spherules containing endospores in infected tissue. It would fit dissemination from a southwestern endemic exposure with tissue spherules."
+      },
+      {
+        "text": "Cryptococcus neoformans",
+        "isCorrect": false,
+        "rationale": "Cryptococcus is an encapsulated yeast detected with India ink, mucicarmine, or capsular antigen testing. It is not characterized by intracellular oval yeast."
+      },
+      {
+        "text": "Pneumocystis jirovecii",
+        "isCorrect": false,
+        "rationale": "Pneumocystis causes pneumonia with extracellular cysts and bilateral ground-glass opacities. It cannot be cultured and does not appear as yeast inside macrophages."
+      },
+      {
+        "text": "Histoplasma capsulatum",
+        "isCorrect": true,
+        "rationale": "The wasting syndrome, pulmonary and gastrointestinal manifestations, low CD4 count, and oval yeast within macrophages identify disseminated histoplasmosis."
+      },
+      {
+        "text": "Candida albicans",
+        "isCorrect": false,
+        "rationale": "Candida is identified by budding yeast and pseudohyphae and commonly causes thrush or esophagitis. It does not produce intracellular oval yeast in macrophages."
+      }
+    ]
+  },
+  {
+    "question": "A 34-year-old woman with HIV has painful swallowing and white esophageal plaques. Biopsy demonstrates pseudohyphae and budding yeast. Which treatment is most appropriate?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Identify the etiology, presentation, diagnosis, treatment, and prophylaxis, as applicable",
+    "options": [
+      {
+        "text": "A macrolide antibiotic",
+        "isCorrect": false,
+        "rationale": "Macrolides are used for Mycobacterium avium complex treatment or prophylaxis. They do not treat fungal esophagitis with pseudohyphae."
+      },
+      {
+        "text": "A fluoroquinolone antibiotic",
+        "isCorrect": false,
+        "rationale": "A fluoroquinolone can treat recurrent nontyphoidal Salmonella septicemia. It does not target Candida esophagitis."
+      },
+      {
+        "text": "A nucleoside analog",
+        "isCorrect": false,
+        "rationale": "Nucleoside analog antiretrovirals inhibit HIV reverse transcription. They do not directly treat the fungal process causing the plaques."
+      },
+      {
+        "text": "A glucocorticoid regimen",
+        "isCorrect": false,
+        "rationale": "Glucocorticoids accompany TMP-SMX for active Pneumocystis pneumonia and may be used for IRIS. They do not eradicate Candida."
+      },
+      {
+        "text": "An azole antifungal",
+        "isCorrect": true,
+        "rationale": "Painful swallowing, esophageal white plaques, pseudohyphae, and budding yeast identify Candida esophagitis, which is treated with an azole antifungal."
+      }
+    ]
+  },
+  {
+    "question": "A 29-year-old health care worker sustains a percutaneous exposure from a source with unknown high-risk status 1 hour ago. After immediate cleansing and reporting, which regimen is the most appropriate next step?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Describe the monitoring and treatment management of HIV+ patients",
+    "options": [
+      {
+        "text": "Tenofovir, emtricitabine, and dolutegravir for four weeks",
+        "isCorrect": true,
+        "rationale": "Post-exposure prophylaxis should begin as soon as possible and uses a three-drug regimen of tenofovir disoproxil fumarate, emtricitabine, and dolutegravir or bictegravir for four weeks."
+      },
+      {
+        "text": "Tenofovir and emtricitabine for six months",
+        "isCorrect": false,
+        "rationale": "A two-drug oral regimen is used for ongoing pre-exposure prevention, not the specified four-week three-drug course after a known exposure."
+      },
+      {
+        "text": "Cabotegravir injections every two months",
+        "isCorrect": false,
+        "rationale": "Long-acting cabotegravir is a PrEP option for high-risk HIV-negative individuals. It is not the stated post-exposure regimen."
+      },
+      {
+        "text": "Lenacapavir injections every six months",
+        "isCorrect": false,
+        "rationale": "Long-acting lenacapavir is an injectable PrEP option. It does not replace the three-drug four-week regimen after this exposure."
+      },
+      {
+        "text": "Fluconazole and TMP-SMX for four weeks",
+        "isCorrect": false,
+        "rationale": "These agents prevent selected opportunistic infections in immunocompromised patients. They do not prevent HIV acquisition after occupational exposure."
+      }
+    ]
+  },
+  {
+    "question": "A 45-year-old man with untreated HIV has fever, cough, and a positive test for active pulmonary tuberculosis. His CD4 count is 38 cells/µL [500-1500 cells/µL]. Which management sequence is most appropriate?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Describe the monitoring and treatment management of HIV+ patients",
+    "options": [
+      {
+        "text": "Start ART alone and defer tuberculosis therapy",
+        "isCorrect": false,
+        "rationale": "Active tuberculosis requires immediate multidrug treatment. ART does not replace therapy directed at Mycobacterium tuberculosis."
+      },
+      {
+        "text": "Start tuberculosis therapy and add ART after two weeks",
+        "isCorrect": true,
+        "rationale": "Active tuberculosis is treated immediately, while ART is delayed for two weeks when the CD4 count is below 50 cells/µL to reduce IRIS risk."
+      },
+      {
+        "text": "Start tuberculosis therapy and add ART after eight weeks",
+        "isCorrect": false,
+        "rationale": "An eight-week delay applies when the CD4 count is at least 50 cells/µL. This patient's lower count calls for a two-week delay."
+      },
+      {
+        "text": "Start latent tuberculosis therapy with immediate ART",
+        "isCorrect": false,
+        "rationale": "Isoniazid plus rifapentine is used for latent infection without symptoms. This patient has active pulmonary disease requiring the active-disease regimen."
+      },
+      {
+        "text": "Start ART and azithromycin without tuberculosis therapy",
+        "isCorrect": false,
+        "rationale": "Azithromycin targets Mycobacterium avium complex, not active tuberculosis. The pulmonary infection must be treated with the tuberculosis regimen."
+      }
+    ]
+  },
+  {
+    "question": "A 37-year-old woman with HIV and previously unrecognized tuberculosis develops worsening inflammation at involved sites several weeks after starting effective ART. Which management is most appropriate?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Identify the clinical manifestations of the various phases of HIV infection and progression to AIDS",
+    "options": [
+      {
+        "text": "Stop ART permanently",
+        "isCorrect": false,
+        "rationale": "Stopping ART would reverse viral suppression and immune recovery. IRIS is generally managed while ART is continued."
+      },
+      {
+        "text": "Continue ART alone",
+        "isCorrect": false,
+        "rationale": "ART should continue, but the underlying infection also requires treatment. Significant inflammatory disease may additionally require glucocorticoids."
+      },
+      {
+        "text": "Continue ART and treat infection",
+        "isCorrect": true,
+        "rationale": "IRIS reflects inflammation against a pre-existing infection after immune recovery. Management includes continuing ART and treating the infection, with glucocorticoids when needed."
+      },
+      {
+        "text": "Replace ART with fluconazole",
+        "isCorrect": false,
+        "rationale": "Fluconazole is used for selected fungal infections and does not replace ART or treat tuberculosis-associated IRIS."
+      },
+      {
+        "text": "Withhold infection-directed therapy",
+        "isCorrect": false,
+        "rationale": "The precipitating infection must be treated or its therapy continued. Withholding treatment would permit ongoing pathogen-associated injury."
+      }
+    ]
+  },
+  {
+    "question": "A 50-year-old man with HIV has fever, headache, and progressive confusion. His CD4 count is 62 cells/µL [500-1500 cells/µL], CSF contains capsular antigen, and India ink shows encapsulated yeast. Which initial treatment is most appropriate?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Identify the etiology, presentation, diagnosis, treatment, and prophylaxis, as applicable",
+    "options": [
+      {
+        "text": "Fluconazole monotherapy",
+        "isCorrect": false,
+        "rationale": "Fluconazole is used for maintenance after induction and for qualifying prophylaxis without meningitis. Positive CSF establishes active CNS disease requiring induction therapy."
+      },
+      {
+        "text": "Itraconazole monotherapy",
+        "isCorrect": false,
+        "rationale": "Itraconazole is used for selected histoplasmosis and coccidioidomycosis indications. It is not the specified induction regimen for cryptococcal meningitis."
+      },
+      {
+        "text": "TMP-SMX plus glucocorticoid",
+        "isCorrect": false,
+        "rationale": "This regimen treats active Pneumocystis pneumonia. It would fit dyspnea, dry cough, and bilateral ground-glass opacities."
+      },
+      {
+        "text": "Amphotericin B plus flucytosine",
+        "isCorrect": true,
+        "rationale": "Encapsulated yeast and positive CSF capsular antigen identify cryptococcal meningitis, requiring induction with amphotericin B plus flucytosine."
+      },
+      {
+        "text": "Azithromycin plus ethambutol",
+        "isCorrect": false,
+        "rationale": "This combination treats active Mycobacterium avium complex disease. It does not treat an encapsulated fungal meningitis."
+      }
+    ]
+  },
+  {
+    "question": "A 44-year-old man with multidrug-resistant HIV is prescribed an entry inhibitor after testing confirms exclusive use of CCR5. Which cellular mechanism accounts for this drug's activity?",
+    "difficulty_order": "3rd",
+    "cited_learning_objective": "Explain the molecular pharmacology of major drugs for treating HIV/AIDS",
+    "options": [
+      {
+        "text": "Binding gp120 on virions",
+        "isCorrect": false,
+        "rationale": "Fostemsavir's active metabolite binds gp120 and prevents its interaction with CD4. It is not selected based specifically on CCR5 tropism."
+      },
+      {
+        "text": "Binding domain two of CD4",
+        "isCorrect": false,
+        "rationale": "Ibalizumab binds domain 2 of CD4 and prevents entry-related conformational changes. Its mechanism is not selective blockade of CCR5."
+      },
+      {
+        "text": "Binding gp41 fusion helices",
+        "isCorrect": false,
+        "rationale": "Enfuvirtide binds gp41 by mimicking HR2 and blocking HR1-HR2 interaction. It does not act through the tested host coreceptor."
+      },
+      {
+        "text": "Binding p24 capsid interfaces",
+        "isCorrect": false,
+        "rationale": "Lenacapavir binds p24 capsid interfaces and impairs several replication stages. Viral coreceptor usage does not determine its direct target."
+      },
+      {
+        "text": "Binding CCR5 on host cells",
+        "isCorrect": true,
+        "rationale": "Maraviroc binds host-cell CCR5 and prevents interaction with viral gp120, blocking entry of CCR5-tropic HIV."
+      }
+    ]
+  }
+]
