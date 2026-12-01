@@ -42,9 +42,9 @@
         "rationale": "One to two half-lives are insufficient to approach the stated steady state. This interval would describe an earlier accumulation phase."
       },
       {
-        "text": "Four to five half-lives",
+        "text": "Two to three half-lives",
         "isCorrect": false,
-        "rationale": "This is the correct time range conceptually, but this option is marked incorrect only if another option duplicates it; therefore, it cannot serve as a valid distractor."
+        "rationale": "Two to three half-lives leave a substantial gap before steady state. Repeated dosing approaches the desired concentration after about four to five half-lives."
       },
       {
         "text": "Four to five half-lives",
@@ -84,9 +84,9 @@
         "rationale": "Renal drug clearance describes removal of a drug by the kidneys. It would be relevant when relating renal function to maintenance dosing."
       },
       {
-        "text": "Total glomerular filtration rate",
+        "text": "Single-nephron filtration rate",
         "isCorrect": false,
-        "rationale": "This option expresses the same concept as the key and would create a second correct answer; therefore, it cannot function as a valid distractor."
+        "rationale": "Single-nephron filtration rate is not the sum across all functioning nephrons. That sum is the glomerular filtration rate."
       },
       {
         "text": "Glomerular filtration rate",
@@ -212,9 +212,9 @@
         "rationale": "Sixty percent dosing exceeds the clearance fraction and would raise average exposure. It would fit renal function at 60% of normal."
       },
       {
-        "text": "Use forty percent dosing",
+        "text": "Use thirty percent dosing",
         "isCorrect": false,
-        "rationale": "This duplicates the correct proportional adjustment and would create a second key; therefore, it cannot serve as a valid distractor."
+        "rationale": "Thirty percent of the original rate is below the remaining clearance and would undershoot the previous exposure. Clearance at 40% of normal supports about 40% of the dose rate."
       },
       {
         "text": "Use forty percent dosing",
@@ -293,9 +293,9 @@
     "cited_learning_objective": "Explain the pharmacokinetic basis for drug dosage adjustment (Competencies II.1; OMED640:4)",
     "options": [
       {
-        "text": "Usual loading, reduced maintenance",
+        "text": "Usual loading, usual maintenance",
         "isCorrect": false,
-        "rationale": "This is the correct pharmacokinetic pairing and would create a second key if retained as a distractor."
+        "rationale": "An unchanged distribution volume supports the usual loading dose, but reduced clearance makes the usual maintenance rate too high."
       },
       {
         "text": "Reduced loading, usual maintenance",
@@ -399,9 +399,9 @@
         "rationale": "Adjustment should follow monitoring rather than precede estimation. This sequence lacks a rational initial dose selection."
       },
       {
-        "text": "Estimate, start, monitor, adjust",
+        "text": "Estimate, monitor, start, adjust",
         "isCorrect": false,
-        "rationale": "This duplicates the correct sequence and would create a second key; therefore, it cannot function as a distractor."
+        "rationale": "Monitoring cannot assess a response before the regimen is started. The order is estimate, start, monitor, then adjust."
       },
       {
         "text": "Estimate, adjust, start, monitor",
@@ -532,9 +532,9 @@
         "rationale": "An unchanged rate with one-fifth clearance produces a fivefold concentration increase. This would be suitable only if clearance were unchanged."
       },
       {
-        "text": "Reduce the rate fivefold",
+        "text": "Reduce the rate by five percent",
         "isCorrect": false,
-        "rationale": "This is equivalent to the correct adjustment and would create a second key if used as a distractor."
+        "rationale": "A five-percent reduction leaves the infusion far above the new clearance. Clearance at one-fifth of normal is matched by an infusion rate of one-fifth."
       },
       {
         "text": "Use one-fifth infusion rate",
@@ -591,9 +591,9 @@
         "rationale": "This represents one-fourth of the standard dose. It would fit a fourfold rather than threefold creatinine increase under the simplified relationship."
       },
       {
-        "text": "200 mg twice daily",
+        "text": "250 mg twice daily",
         "isCorrect": false,
-        "rationale": "This is the correct proportional result and would create a second key if retained as a distractor."
+        "rationale": "Two hundred fifty milligrams is not one-third of 600 mg. A threefold creatinine rise corresponds to about one-third of normal clearance, or 200 mg."
       },
       {
         "text": "200 mg twice daily",
@@ -741,14 +741,14 @@
     "cited_learning_objective": "Describe the KDIGO recommended stepwise approach to adjusting drug dosage regimens for patients with CKD and AKI (Competencies III.4; OMED640:4)",
     "options": [
       {
-        "text": "The estimate may be imprecise",
+        "text": "The estimate ignores muscle mass",
         "isCorrect": false,
-        "rationale": "This is the correct interpretation and would create a second key if retained as a distractor."
+        "rationale": "Creatinine generation changes with muscle mass, so a creatinine-based estimate can miss the true filtration rate. It is not independent of muscle mass."
       },
       {
-        "text": "The estimate may be imprecise",
+        "text": "The estimate must exceed true filtration",
         "isCorrect": false,
-        "rationale": "This duplicates the correct answer and therefore cannot function as a valid distractor."
+        "rationale": "Low muscle mass can make the estimate too high and high muscle mass can make it too low. The error is not forced in one direction."
       },
       {
         "text": "The estimate is always exact",
@@ -805,9 +805,9 @@
     "cited_learning_objective": "Explain the pharmacokinetic basis for drug dosage adjustment (Competencies II.1; OMED640:4)",
     "options": [
       {
-        "text": "Divide the loading dose",
+        "text": "Give the full loading dose at once",
         "isCorrect": false,
-        "rationale": "This is the correct strategy and would create a second key if retained as a distractor."
+        "rationale": "A single full loading dose reaches the target sooner but does not limit the large exposure of a toxic drug with a high distribution volume. Dividing the loading dose does both."
       },
       {
         "text": "Divide the loading dose",

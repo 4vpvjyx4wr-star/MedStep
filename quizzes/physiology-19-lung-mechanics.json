@@ -207,9 +207,9 @@
         "rationale": "Forceful large breaths further increase the pressure needed to expand a low-compliance lung. They do not minimize elastic work."
       },
       {
-        "text": "Rapid breaths with smaller volumes",
+        "text": "Irregular breaths with larger volumes",
         "isCorrect": false,
-        "rationale": "This describes the correct strategy but adds an unnecessary comparative construction. A valid single-best-answer item should not contain a synonymous second key."
+        "rationale": "Larger volumes raise elastic work in a stiff lung. The lower-work pattern that preserves minute ventilation is rapid shallow breathing."
       },
       {
         "text": "Rapid shallow breathing",
@@ -325,9 +325,9 @@
     "cited_learning_objective": "Explain the concept of lung compliance",
     "options": [
       {
-        "text": "Decreased compliance and decreased FRC",
+        "text": "Decreased compliance and increased FRC",
         "isCorrect": false,
-        "rationale": "Both changes are expected in fibrosis, creating a second key. A valid item must distinguish between compliance and equilibrium-volume consequences rather than offer both."
+        "rationale": "Fibrosis lowers compliance and shifts the equilibrium volume down, so FRC falls. An increased FRC would be the opposite volume change."
       },
       {
         "text": "Increased compliance and increased FRC",
@@ -490,9 +490,9 @@
         "rationale": "Opening the pleural space eliminates rather than strengthens negative pressure. More negative pressure would expand the lung during inspiration."
       },
       {
-        "text": "Pleural pressure equals atmospheric pressure",
+        "text": "Pleural pressure becomes subatmospheric",
         "isCorrect": false,
-        "rationale": "This is the same immediate pressure change as the keyed option and therefore creates a second correct answer. It should not coexist in a valid item."
+        "rationale": "Opening the pleural space to ambient air lets pleural pressure rise to atmospheric pressure. It does not become more subatmospheric."
       },
       {
         "text": "Alveolar pressure remains highly negative",
@@ -527,9 +527,9 @@
         "rationale": "There is no airflow at equilibrium because alveolar pressure equals atmospheric pressure. Airflow and pressure are not the opposing static recoil forces."
       },
       {
-        "text": "Inward lung recoil and outward chest recoil",
+        "text": "Inward chest recoil and inward lung recoil",
         "isCorrect": false,
-        "rationale": "This is mechanically identical to the correct option and would create a second key. A valid item cannot include synonymous force descriptions."
+        "rationale": "At functional residual capacity the chest wall recoils outward, balancing the inward recoil of the lung. Both recoils are not inward."
       },
       {
         "text": "Inward pulmonary recoil and outward chest recoil",
@@ -709,9 +709,9 @@
     "cited_learning_objective": "Analyze the changes in pulmonary pressure during inspiration-expiration cycle",
     "options": [
       {
-        "text": "Pulmonary elastic recoil",
+        "text": "Airway resistive pressure loss",
         "isCorrect": false,
-        "rationale": "This is synonymous with the keyed lung recoil force and would create a second correct answer. A valid option set must not include both."
+        "rationale": "The difference between alveolar and pleural pressure during forced expiration is elastic recoil, not the resistive drop along the airway."
       },
       {
         "text": "Chest wall expansion",
@@ -869,9 +869,9 @@
     "cited_learning_objective": "Explain the role of surfactant and the consequences of its functional role in NRDS",
     "options": [
       {
-        "text": "Type II pneumocyte surfactant",
+        "text": "Type I pneumocyte surfactant",
         "isCorrect": false,
-        "rationale": "This is the same product and cellular source as the keyed option, producing a second key. A valid item must not include synonymous answers."
+        "rationale": "Type I cells line the alveolus but do not secrete surfactant. Surfactant comes from type II cells and interrupts water-water attraction."
       },
       {
         "text": "Type II cell surfactant",

@@ -3416,12 +3416,45 @@ function formatLectureStemError(n,total){
   return n+' of '+total+' question'+(n===1?' has':' have')+
     ' the word "lecture" in the stem — rewrite those stems (OK in rationales).';
 }
+const SECOND_KEY_EXCUSE=/not keyed here|but not keyed\b|\bsecond key\b|second correct|option set requires exactly one|creates a second key|would create a second|synonymous with the keyed|listed below|designated below|cannot validly|valid distractor|item requires correction|requires correction before|intentionally not (?:the )?keyed|keyed status should be true|incorrect key conflict/i;
+function optionTextIdentity(text){
+  return String(text||'').replace(/\s+/g,' ').trim();
+}
+function questionOptionIntegrityIssue(q){
+  const opts=Array.isArray(q&&q.options)?q.options:[];
+  if(opts.length<2) return '';
+  const seen=new Set();
+  let keyed=0;
+  for(let i=0;i<opts.length;i++){
+    const opt=opts[i];
+    const text=optionTextIdentity(opt&&opt.text);
+    if(text){
+      if(seen.has(text)) return 'lists the same answer more than once';
+      seen.add(text);
+    }
+    if(isQuizOptionCorrect(opt)) keyed++;
+    else if(SECOND_KEY_EXCUSE.test(String(opt&&opt.rationale||''))){
+      return 'marks a second correct answer as wrong';
+    }
+  }
+  if(keyed!==1) return 'does not have exactly one correct choice';
+  return '';
+}
+function questionsWithOptionIntegrityIssues(list){
+  return (list||[]).filter(q=>questionOptionIntegrityIssue(normalizeQuizQuestion(q)));
+}
+function formatOptionIntegrityError(n,total){
+  return n+' of '+total+' question'+(n===1?'':'s')+' ha'+(n===1?'s':'ve')+
+    ' the correct answer listed twice or another true choice marked wrong. Each question needs exactly one distinct correct choice.';
+}
 function quizContentValidationError(list){
   const qs=(list||[]).map(normalizeQuizQuestion);
   const short=questionsMissingMinOptions(qs);
   if(short.length) return formatShortOptionsError(short.length, qs.length);
   const lecture=questionsWithLectureInStem(qs);
   if(lecture.length) return formatLectureStemError(lecture.length, qs.length);
+  const integrity=qs.filter(q=>questionOptionIntegrityIssue(q));
+  if(integrity.length) return formatOptionIntegrityError(integrity.length, qs.length);
   return '';
 }
 const ALL_THEMES=[
@@ -3479,6 +3512,8 @@ g. Forbidden: parentheticals like "(X because Y)"; hedges ("likely due to"); any
 h. Homogeneous types (all enzymes, all diagnoses, all antibody isotypes, all signaling molecules, all sites of action). Mixed types (e.g., three drugs and two side effects) are dead options students skip. If a fifth same-category choice is hard, invent a near-miss—do not emit four options.
 i. The student must know the material. Never let wording give the answer away (length tell, extra clause only on the key, placeholder distractors beside a fully formed key). Put explanations in the stem or rationale, not the choice.
 j. SINGLE BEST ANSWER (DISQUALIFYING): Exactly one option is medically correct for this stem. If two options could both be true, rewrite the stem or the distractor until only one remains correct. Never mark a true statement wrong because of phrasing, "not what was asked," or a wording technicality — that is a second key. A distractor must be factually wrong for this patient, mechanism, or LO.
+k. NO DUPLICATE KEYS (DISQUALIFYING): No two options may share text or restate the same fact. If both could be defended, replace one with a medically false choice. Never mark a true choice incorrect.
+l. RATIONALE HONESTY (DISQUALIFYING): A wrong-answer rationale must name a medical failure. Never say the option is correct, "not keyed," or "a second key." Replace that option.
 
 6. ANSWER POSITION BALANCE:
 Distribute keys across A, B, C, D, and E. Each letter should be correct approximately 6 times across 30 questions. No letter may be correct more than 7 times. Randomize positions. NEVER use the same key position for more than 2 consecutive items. If an item has more than five options, the key may be any of those letters and must still be randomized.
@@ -3491,7 +3526,7 @@ c. If any rationale content is your inference rather than a stated source fact, 
 8. NO FORMATTING CUES: Do not bold, italicize, or otherwise mark any option. Teach the medicine; do not cite the deck.
 
 9. OUTPUT FORMAT
-Return ONLY a valid JSON array. No preamble, markdown fences, commentary, or extra keys. Use this schema only. Before emitting, search each item's "question" string: if it contains "lecture" in any case, rewrite that stem until the word is gone (rationales may keep it). Then verify every item: at least five homogeneous options (prefer five; never fewer); +-2 word parity across ALL options; exactly one isCorrect true and no second keys; incorrect rationales cite a medical failure not a phrasing quibble; difficulty matches a USMLE-style medical school exam (1st-order high-yield lecture facts; 2nd/3rd NBME-style application, not trivia or trick wording); difficulty_order matches the assigned mix; cited_learning_objective is the named LO; no source-pointers in question text.
+Return ONLY a valid JSON array. No preamble, markdown fences, commentary, or extra keys. Use this schema only. Before emitting, search each item's "question" string: if it contains "lecture" in any case, rewrite that stem until the word is gone (rationales may keep it). Then verify every item: at least five homogeneous options; +-2 word parity; exactly one isCorrect; no repeated or synonymous option; wrong rationales name a medical failure and never admit the choice is correct; difficulty matches the assigned order; cited_learning_objective is the named LO; no source-pointers in question text.
 
 10. CHARACTER ENCODING (CRITICAL)
 a. Valid UTF-8 JSON. Never emit mojibake (â, Â², Â°, Âµ, or Windows-1252 artifacts).
@@ -3524,6 +3559,12 @@ const LS_CHANGELOG_SEEN='medstep_changelog_seen';
 const LS_CHANGELOG_OPEN='medstep_changelog_open';
 const CHANGELOG_VISIBLE_COUNT=3;
 const MEDSTEP_CHANGELOG=[
+  {
+    id:'2026-11-19-duplicate-keys',
+    date:'2026-11-19',
+    title:'Duplicate correct answers removed',
+    body:'Questions no longer list the right answer twice, or mark a second true choice wrong because only one bubble can be selected. Pasted quizzes with that defect are rejected, and the affected library quizzes were repaired.'
+  },
   {
     id:'2026-10-23-single-best-answer',
     date:'2026-10-23',
@@ -8699,6 +8740,11 @@ function initQuiz(){
       ));
     }
     const lectureN = questionsWithLectureInStem(raw).length;
+    const integrity = questionsWithOptionIntegrityIssues(raw);
+    if (integrity.length) {
+      alert(formatOptionIntegrityError(integrity.length, raw.length));
+      return;
+    }
     buildQuiz(raw, meta);
     if (lectureN) showToast('⚠️ ' + formatLectureStemError(lectureN, raw.length));
   }catch(e){alert('Invalid JSON. Make sure you copied the full Copilot output.');}
@@ -9333,6 +9379,8 @@ function validateEditQuestionForm(edited) {
   if (edited.options.length < minOpts) return 'Provide at least ' + minOpts + ' answer options.';
   if (questionStemHasLecture(edited)) return 'Remove the word "lecture" from the question stem. It is OK in rationales.';
   if (edited.options.filter(o => o.isCorrect).length !== 1) return 'Mark exactly one answer as correct.';
+  const integrity = questionOptionIntegrityIssue(edited);
+  if (integrity) return 'This question ' + integrity + '. Keep one correct choice, and replace any extra true choice with one that is medically false.';
   for (let i = 0; i < edited.options.length; i++) {
     const letter = optionLetter(i);
     if (!edited.options[i].text) return 'Answer ' + letter + ' text is required.';
@@ -12080,10 +12128,11 @@ function dedupeQuizQuestions(questions) {
   return { questions: out, removed };
 }
 
-function formatQuizJsonStatus(count, removed, shortCount, lectureCount) {
+function formatQuizJsonStatus(count, removed, shortCount, lectureCount, integrityCount) {
   const issues = [];
   if (shortCount) issues.push(formatShortOptionsError(shortCount, count));
   if (lectureCount) issues.push(formatLectureStemError(lectureCount, count));
+  if (integrityCount) issues.push(formatOptionIntegrityError(integrityCount, count));
   if (issues.length) {
     let msg = '❌ ' + issues.join(' ');
     if (removed) {
@@ -15354,9 +15403,11 @@ document.getElementById('new-quiz-json').addEventListener('input', function() {
     return;
   }
   const deduped = dedupeQuizQuestions(sanitizeQuizData(parsed));
-  const short = questionsMissingMinOptions(deduped.questions.map(normalizeQuizQuestion));
+  const normalized = deduped.questions.map(normalizeQuizQuestion);
+  const short = questionsMissingMinOptions(normalized);
   const lectureStems = questionsWithLectureInStem(deduped.questions);
-  msg.textContent = formatQuizJsonStatus(deduped.questions.length, deduped.removed, short.length, lectureStems.length);
+  const integrity = questionsWithOptionIntegrityIssues(normalized);
+  msg.textContent = formatQuizJsonStatus(deduped.questions.length, deduped.removed, short.length, lectureStems.length, integrity.length);
   msg.style.color = (short.length || lectureStems.length) ? 'var(--danger)' : 'var(--success)';
 });
 

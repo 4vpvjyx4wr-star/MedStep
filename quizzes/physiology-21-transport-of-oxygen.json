@@ -133,9 +133,9 @@
     "cited_learning_objective": "Understand carrying capacity.",
     "options": [
       {
-        "text": "About 20.3 mL O2/dL",
+        "text": "About 18.0 mL O2/dL",
         "isCorrect": false,
-        "rationale": "This is the correct numerical capacity but is placed as a distractor only if another answer were equivalent; therefore, this option cannot remain incorrect under the single-best-answer rule."
+        "rationale": "Eighteen milliliters per deciliter is below 15 g/dL times 1.35 mL/g. That product is about 20.3 mL O2/dL."
       },
       {
         "text": "About 15.0 mL O2/dL",
@@ -197,9 +197,9 @@
     "cited_learning_objective": "Analyze the factors that shift the oxygen-hemoglobin dissociation curve to the left and right, and changes its shape.",
     "options": [
       {
-        "text": "Decreased hemoglobin oxygen affinity",
+        "text": "Increased hemoglobin oxygen affinity",
         "isCorrect": false,
-        "rationale": "This is physiologically correct for the described findings and would create a second key; therefore, this option cannot validly be marked incorrect."
+        "rationale": "Higher affinity holds oxygen on hemoglobin and opposes unloading in warm, acid, hypercapnic tissue. Unloading increases when affinity falls."
       },
       {
         "text": "Decreased tissue oxygen unloading",
@@ -426,9 +426,9 @@
         "rationale": "Increased carbon dioxide decreases oxygen affinity. Increased affinity with reduced unloading would occur after a left shift."
       },
       {
-        "text": "Decreased affinity with enhanced unloading",
+        "text": "Unchanged affinity with reduced unloading",
         "isCorrect": false,
-        "rationale": "This is the correct Bohr-effect response and would create a second key; therefore, this option cannot validly remain incorrect."
+        "rationale": "The Bohr effect lowers affinity so more oxygen is released at the same PO2. Affinity does not stay the same while unloading falls."
       },
       {
         "text": "Increased affinity with enhanced loading",
@@ -485,9 +485,9 @@
     "cited_learning_objective": "Understand the two forms oxygen are carried in the blood and the oxygen-hemoglobin dissociation curve. Be able to calculate total oxygen content of the blood.",
     "options": [
       {
-        "text": "Approximately 13.45 mL O2/dL",
+        "text": "Approximately 13.15 mL O2/dL",
         "isCorrect": false,
-        "rationale": "This is the correct calculated value and would create a second key; therefore, this option cannot validly be marked incorrect."
+        "rationale": "Hemoglobin-bound oxygen is about 13.15 mL/dL, but arterial content also includes 0.3 mL/dL dissolved at a PO2 of 100 mmHg. The sum is about 13.45."
       },
       {
         "text": "Approximately 20.00 mL O2/dL",
@@ -586,9 +586,9 @@
         "rationale": "Carbon monoxide reduces available heme sites and increases affinity at remaining sites. This option reverses both toxic effects."
       },
       {
-        "text": "Reduced heme availability and increased affinity",
+        "text": "Increased binding sites and easier unloading",
         "isCorrect": false,
-        "rationale": "This accurately describes carbon monoxide toxicity and would create a second key; therefore, it cannot validly remain incorrect."
+        "rationale": "Carbon monoxide does the opposite: it occupies heme sites and increases the affinity of the remaining sites, so unloading is harder."
       },
       {
         "text": "Reduced binding sites and tighter retention",
@@ -645,9 +645,9 @@
     "cited_learning_objective": "Analyze the factors that shift the oxygen-hemoglobin dissociation curve to the left and right, and changes its shape.",
     "options": [
       {
-        "text": "Lower saturation with greater unloading",
+        "text": "Unchanged saturation with reduced unloading",
         "isCorrect": false,
-        "rationale": "This describes the correct consequence of a right shift and would create a second key; therefore, it cannot validly remain incorrect."
+        "rationale": "A right shift lowers saturation at the same PO2 and releases more oxygen. Saturation does not stay fixed while unloading decreases."
       },
       {
         "text": "Higher saturation with reduced unloading",
@@ -714,9 +714,9 @@
         "rationale": "Content rises when hemoglobin concentration increases and saturation remains complete. Reduced content would characterize anemia."
       },
       {
-        "text": "Normal pressure with increased oxygen content",
+        "text": "Reduced pressure with increased oxygen content",
         "isCorrect": false,
-        "rationale": "This is the correct polycythemia pattern and would create a second key; therefore, it cannot validly remain incorrect."
+        "rationale": "The PO2 is normal, not reduced. Polycythemia raises oxygen content at that normal pressure because more hemoglobin is available."
       },
       {
         "text": "Reduced pressure with normal oxygen content",
@@ -869,19 +869,19 @@
     "cited_learning_objective": "Analyze the pathway of CO2 to bicarbonate in systemic capillary.",
     "options": [
       {
-        "text": "Rapid carbon dioxide hydration",
+        "text": "Suppressed carbonic anhydrase activity",
         "isCorrect": false,
-        "rationale": "This is the correct initiating event and would create a second key; therefore, it cannot validly remain incorrect."
+        "rationale": "Blocking carbonic anhydrase slows the reaction that generates bicarbonate for chloride exchange. The chloride difference is initiated by carbonic anhydrase activity."
       },
       {
-        "text": "Rapid carbonic acid formation",
+        "text": "Primary active chloride pumping",
         "isCorrect": false,
-        "rationale": "This is also part of the same correct pathway and would create another key; therefore, it cannot validly be retained as an incorrect option."
+        "rationale": "Venous erythrocytes do not concentrate chloride with a primary pump. Chloride enters in exchange for bicarbonate generated by carbonic anhydrase."
       },
       {
-        "text": "Accelerated bicarbonate production",
+        "text": "Accelerated oxygen loading in venous blood",
         "isCorrect": false,
-        "rationale": "Bicarbonate production drives its exit and chloride entry, making this another correct description. It cannot validly serve as a distractor."
+        "rationale": "Venous blood is unloading oxygen, not loading it. The chloride shift starts when carbonic anhydrase hydrates carbon dioxide."
       },
       {
         "text": "Suppressed oxygen binding",

@@ -485,9 +485,9 @@
     "cited_learning_objective": "Evaluate Starling forces in pathophysiological states, which result in the formation of edema (accumulation of fluid in the interstitium).",
     "options": [
       {
-        "text": "Increased capillary hydrostatic pressure",
+        "text": "Increased arteriolar hydrostatic pressure",
         "isCorrect": false,
-        "rationale": "This is the dangerous near-match but is intentionally not keyed because the option set requires one best answer tied to the unprotected capillary segment. Increased hydrostatic pressure would be correct if the question asked for the altered Starling force alone."
+        "rationale": "Intact precapillary vessels limit transmission of arterial pressure. The unprotected downstream segment is the venule, where venous pressure raises hydrostatic pressure and filtration."
       },
       {
         "text": "Increased venular hydrostatic pressure",
@@ -741,9 +741,9 @@
     "cited_learning_objective": "Describe lymphatic system and discuss control of lymph flow, explain how is permeability of lymph vessels different from permeability of capillaries.",
     "options": [
       {
-        "text": "Lymphatic flow saturation",
+        "text": "Lymphatic flow acceleration",
         "isCorrect": false,
-        "rationale": "This is the dangerous near-match but is not keyed because the decisive feature is exhausted compensatory capacity rather than the graph label alone. It would be correct if the task asked for the pressure-flow plateau."
+        "rationale": "Further pressure is no longer increasing drainage, so lymph flow is not still accelerating. The plateau means lymphatic capacity is exhausted."
       },
       {
         "text": "Capillary pressure normalization",
@@ -811,8 +811,8 @@
       },
       {
         "text": "Filtration at 11 mL/min",
-        "isCorrect": true,
-        "rationale": "NFP is 11 mmHg, but multiplying by Kf of 2 yields 22 mL/min. Therefore this option is not correct as written."
+        "isCorrect": false,
+        "rationale": "Eleven millimeters of mercury is the net filtration pressure, not the flow. Flow is that pressure times Kf, which is 22 mL/min."
       },
       {
         "text": "Reabsorption at 11 mL/min",
@@ -821,8 +821,8 @@
       },
       {
         "text": "Filtration at 22 mL/min",
-        "isCorrect": false,
-        "rationale": "NFP = (35 + 3) - (25 + 2) = 11 mmHg, and rate = 2 × 11 = 22 mL/min. This is the mathematically correct result and therefore exposes a second key."
+        "isCorrect": true,
+        "rationale": "Net filtration pressure is (35 + 3) - (25 + 2) = 11 mmHg. Multiplying by Kf of 2 mL/min/mmHg gives filtration of 22 mL/min."
       },
       {
         "text": "Filtration at 16 mL/min",
@@ -901,9 +901,9 @@
     "cited_learning_objective": "Describe lymphatic system and discuss control of lymph flow, explain how is permeability of lymph vessels different from permeability of capillaries.",
     "options": [
       {
-        "text": "Lymphatics normally accept interstitial proteins",
+        "text": "Lymphatics normally secrete plasma proteins",
         "isCorrect": false,
-        "rationale": "This is the underlying distinction, but it is not keyed because the option set requires the consequence to specify impaired protein removal. It would be correct if the question asked only for normal permeability."
+        "rationale": "Lymphatics do not add plasma proteins to the interstitium. They remove interstitial protein, so lymphatic obstruction lets protein accumulate."
       },
       {
         "text": "Capillaries normally absorb interstitial proteins",

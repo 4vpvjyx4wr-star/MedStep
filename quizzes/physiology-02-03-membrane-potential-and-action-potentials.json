@@ -133,24 +133,24 @@
     "cited_learning_objective": "Describe the primary determinant of and other factors contributing to resting membrane potential and how major ion membrane permeability changes or concentration changes affect the membrane potential.",
     "options": [
       {
-        "text": "-94 mV equilibrium potential",
+        "text": "Sodium equilibrium potential",
         "isCorrect": false,
-        "rationale": "This is the correct direction, but not keyed."
+        "rationale": "Opening more potassium channels moves the membrane toward EK, not toward the positive sodium equilibrium potential."
       },
       {
-        "text": "Closer to K+ equilibrium potential",
+        "text": "Closer to the sodium equilibrium",
         "isCorrect": false,
-        "rationale": "Conceptually correct but not the best single answer format relative to options."
+        "rationale": "Sodium equilibrium is far positive to the resting potential. Added potassium permeability pulls the membrane toward EK."
       },
       {
-        "text": "More negative membrane voltage",
+        "text": "More positive membrane voltage",
         "isCorrect": false,
-        "rationale": "True but less specific."
+        "rationale": "The resting potential is already positive to EK. Opening potassium channels makes the membrane more negative as it approaches EK, not more positive."
       },
       {
-        "text": "Toward potassium equilibrium voltage",
+        "text": "Toward the calcium equilibrium voltage",
         "isCorrect": false,
-        "rationale": "True but not the keyed choice."
+        "rationale": "Calcium equilibrium is strongly positive. The conductance being increased is potassium conductance, so the membrane moves toward EK."
       },
       {
         "text": "Potassium equilibrium potential",
@@ -293,14 +293,14 @@
     "cited_learning_objective": "Explain the ionic bases underlying each phase of an action potential.",
     "options": [
       {
-        "text": "Rapid sodium ion influx",
+        "text": "Rapid potassium ion efflux",
         "isCorrect": false,
-        "rationale": "Correct concept but not keyed."
+        "rationale": "Potassium efflux repolarizes the membrane and does not produce the rising phase. The rising phase is the transient increase in sodium conductance."
       },
       {
-        "text": "Opening voltage-gated sodium channels",
+        "text": "Opening voltage-gated calcium channels",
         "isCorrect": false,
-        "rationale": "This initiates Na+ influx."
+        "rationale": "A calcium-channel opening is not the conductance that drives the rapid rising phase of a typical neuronal action potential. That phase is the transient rise in gNa."
       },
       {
         "text": "Transient increase in gNa",
@@ -559,9 +559,9 @@
         "rationale": "This concerns propagation."
       },
       {
-        "text": "Accommodation of excitability",
+        "text": "Anodal break excitation",
         "isCorrect": false,
-        "rationale": "Conceptually correct but not keyed."
+        "rationale": "Anodal break excitation is a spike when an anode is removed. A slow depolarization that never fires does so because sodium channels inactivate before threshold is reached."
       },
       {
         "text": "Sustained sodium-channel inactivation",
@@ -596,9 +596,9 @@
         "rationale": "Important for conduction, not initial generation."
       },
       {
-        "text": "Initial axon hillock segment",
+        "text": "Myelin internodal segment",
         "isCorrect": false,
-        "rationale": "This is the correct concept."
+        "rationale": "The internode is covered by myelin and has few sodium channels. Action potentials are initiated at the axon hillock, where sodium-channel density is highest."
       },
       {
         "text": "Axon hillock trigger zone",
@@ -651,8 +651,8 @@
       },
       {
         "text": "Guillain-Barré syndrome",
-        "isCorrect": false,
-        "rationale": "This is the correct diagnosis."
+        "isCorrect": true,
+        "rationale": "Subacute weakness and sensory change weeks after a viral illness, with segmental peripheral-nerve demyelination, is Guillain-Barré syndrome."
       },
       {
         "text": "Central optic demyelination",
@@ -665,9 +665,9 @@
         "rationale": "Not a demyelinating disease."
       },
       {
-        "text": "Peripheral demyelinating neuropathy",
-        "isCorrect": true,
-        "rationale": "Correct. The lecture identifies Guillain-Barré as a peripheral demyelinating disorder after infection."
+        "text": "Central nervous system demyelination",
+        "isCorrect": false,
+        "rationale": "Central demyelination, as in multiple sclerosis, does not produce the segmental peripheral-nerve demyelination in this illness. The post-infectious peripheral pattern is Guillain-Barré syndrome."
       }
     ]
   },
@@ -742,8 +742,8 @@
     "options": [
       {
         "text": "Blocks voltage-gated sodium channels",
-        "isCorrect": false,
-        "rationale": "This is the correct mechanism."
+        "isCorrect": true,
+        "rationale": "Local anesthetics bind voltage-gated sodium channels and prevent the sodium influx required to generate an action potential."
       },
       {
         "text": "Blocks electrogenic pump activity",
@@ -756,9 +756,9 @@
         "rationale": "Not the mechanism provided."
       },
       {
-        "text": "Inhibits action-potential conduction",
-        "isCorrect": true,
-        "rationale": "Correct. Local anesthetics block Na+ channels, reducing action-potential generation and conduction."
+        "text": "Opens voltage-gated sodium channels",
+        "isCorrect": false,
+        "rationale": "Opening sodium channels would promote action potentials and preserve sensation. Local anesthetics block those channels."
       },
       {
         "text": "Produces central demyelination",
@@ -884,9 +884,9 @@
         "rationale": "Occurs before the positive phase."
       },
       {
-        "text": "Positive overshoot phase",
+        "text": "Subthreshold local response",
         "isCorrect": false,
-        "rationale": "This is the correct concept."
+        "rationale": "A subthreshold local response stays negative and decays. The positive portion of an action potential is the overshoot."
       },
       {
         "text": "Overshoot region potential",

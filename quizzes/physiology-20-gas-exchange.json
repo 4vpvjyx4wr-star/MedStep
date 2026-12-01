@@ -485,9 +485,9 @@
     "cited_learning_objective": "Describe the applicability of oxygen transfer in different conditions: thickening of membrane, alveolar hypoxia, strenuous exercise",
     "options": [
       {
-        "text": "Increase inspired oxygen concentration",
+        "text": "Decrease inspired oxygen concentration",
         "isCorrect": false,
-        "rationale": "Increasing inspired oxygen would raise the pressure gradient and is therefore the correct mechanism, but this option cannot be false without creating a second key."
+        "rationale": "A lower inspired oxygen fraction lowers alveolar PO2 and narrows the diffusion gradient. Transfer across a thickened barrier is improved by raising alveolar oxygen pressure."
       },
       {
         "text": "Increase pulmonary blood flow",
@@ -660,9 +660,9 @@
         "rationale": "Rapid gradient disappearance occurs when diffusion is adequate; the persistent pressure difference shows otherwise."
       },
       {
-        "text": "Incomplete end-capillary equilibration",
+        "text": "Perfusion-limited end-capillary equilibration",
         "isCorrect": false,
-        "rationale": "This is also a correct description of diffusion limitation and therefore would create a second key."
+        "rationale": "Perfusion-limited uptake equilibrates before the end of the capillary. Failure of cardiac output to close a 65-to-100 mmHg gap is a persistent diffusion gradient."
       },
       {
         "text": "Persistent end-capillary pressure gradient",
@@ -687,9 +687,9 @@
         "rationale": "Mixed venous oxygen pressure helps define the initial oxygen gradient but is not part of the capacity equation."
       },
       {
-        "text": "Alveolar carbon monoxide pressure",
+        "text": "Mixed venous nitrogen pressure",
         "isCorrect": false,
-        "rationale": "This value is required and is therefore also correct, creating a second key."
+        "rationale": "Nitrogen in mixed venous blood is not the driving pressure for the inhaled test gas. Structural transfer capacity uses the alveolar pressure of that test gas."
       },
       {
         "text": "Capillary carbon monoxide pressure",
@@ -902,8 +902,8 @@
     "options": [
       {
         "text": "Oxygen",
-        "isCorrect": true,
-        "rationale": "This is incorrect: oxygen increases from 60 to 65 mmHg, whereas carbon dioxide increases from 6 to 11 mmHg."
+        "isCorrect": false,
+        "rationale": "Alveolar PO2 rose by 5 mmHg on a large existing gradient, a smaller relative change than the widening of the carbon dioxide gradient."
       },
       {
         "text": "Carbon monoxide",
@@ -912,8 +912,8 @@
       },
       {
         "text": "Carbon dioxide",
-        "isCorrect": false,
-        "rationale": "Carbon dioxide actually has the larger relative increase, so this option would also be correct and creates a second key."
+        "isCorrect": true,
+        "rationale": "Alveolar PCO2 fell by 5 mmHg, which widens the small venous-to-alveolar carbon dioxide gradient by a large fraction. The oxygen gradient, already large, rises only from about 60 mmHg by 5 mmHg."
       },
       {
         "text": "Inspired nitrogen",

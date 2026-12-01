@@ -326,8 +326,8 @@
     "options": [
       {
         "text": "Ipilimumab therapy",
-        "isCorrect": false,
-        "rationale": "Ipilimumab is anti-CTLA-4 and would produce the described effect, but this option is intentionally not keyed only if another true option existed. Because that would create a second key, this item requires correction."
+        "isCorrect": true,
+        "rationale": "Ipilimumab blocks CTLA-4, so CD28 can keep binding B7 on the antigen-presenting cell."
       },
       {
         "text": "Vemurafenib therapy",
@@ -336,8 +336,8 @@
       },
       {
         "text": "Nivolumab therapy",
-        "isCorrect": true,
-        "rationale": "Nivolumab blocks PD-1 rather than CTLA-4, so it does not allow CD28 to outcompete CTLA-4 for B7. This keyed response is inconsistent with the stem."
+        "isCorrect": false,
+        "rationale": "Nivolumab blocks PD-1. Its ligand is PD-L1, not B7, so it does not leave a competitor bound to B7."
       },
       {
         "text": "Vismodegib therapy",
@@ -363,8 +363,8 @@
       },
       {
         "text": "BRAF activation then PTEN loss",
-        "isCorrect": false,
-        "rationale": "This sequence is correct and would create a second key if another option were marked correct. The item therefore requires correction before use."
+        "isCorrect": true,
+        "rationale": "An activating BRAF mutation drives proliferation, and later PTEN loss removes a tumor-suppressor brake."
       },
       {
         "text": "PTCH loss then SMO loss",
@@ -378,8 +378,8 @@
       },
       {
         "text": "BRAF loss then PTEN activation",
-        "isCorrect": true,
-        "rationale": "This reverses both molecular events described and is not the correct sequence. Activated BRAF followed by PTEN inactivation is the progression pattern."
+        "isCorrect": false,
+        "rationale": "Loss of BRAF would remove the proliferative driver, and PTEN activation would restore growth restraint. That is the reverse sequence."
       }
     ]
   },
@@ -496,13 +496,13 @@
       },
       {
         "text": "Test tumor BRAF status",
-        "isCorrect": false,
-        "rationale": "This is the appropriate next step and would create a second key if another option were marked correct. The item therefore requires correction before use."
+        "isCorrect": true,
+        "rationale": "Vemurafenib is a BRAF inhibitor, so the tumor BRAF mutation must be confirmed before it is used."
       },
       {
         "text": "Test tumor PTCH status",
-        "isCorrect": true,
-        "rationale": "PTCH testing concerns Hedgehog-driven basal cell carcinoma and is not the required selection test for vemurafenib. BRAF mutation testing is required."
+        "isCorrect": false,
+        "rationale": "PTCH testing is relevant to hedgehog-pathway inhibitors such as vismodegib, not to vemurafenib."
       },
       {
         "text": "Test tumor p53 status",
@@ -656,8 +656,8 @@
       },
       {
         "text": "Loss of p53 and pRb restraint",
-        "isCorrect": false,
-        "rationale": "This is the correct combined consequence of CDKN2A loss and would create a second key if another option were marked correct. The item therefore requires correction."
+        "isCorrect": true,
+        "rationale": "CDKN2A encodes p14ARF and p16INK4a, which support p53 and pRb restraint. Losing both restraints raises malignant risk."
       },
       {
         "text": "Loss of PD-1 and CTLA-4",
@@ -666,8 +666,8 @@
       },
       {
         "text": "Loss of GLI and Smoothened restraint",
-        "isCorrect": true,
-        "rationale": "This describes Hedgehog-pathway components rather than the p14/ARF and p16/INK4a products of CDKN2A. CDKN2A loss removes p53 and pRb pathway restraints."
+        "isCorrect": false,
+        "rationale": "GLI and Smoothened are hedgehog-pathway effectors. They are not the two cell-cycle regulators encoded at the CDKN2A locus."
       }
     ]
   },
@@ -720,13 +720,13 @@
       },
       {
         "text": "Increased immune tumor destruction",
-        "isCorrect": false,
-        "rationale": "This is the antitumor consequence of IL-2-mediated lymphocyte expansion and would be correct. Marking another option correct would create a second key."
+        "isCorrect": true,
+        "rationale": "Interleukin-2 expands CD4, CD8, and natural-killer cells, and the antitumor effect is immune-mediated tumor destruction."
       },
       {
         "text": "Increased tumor DNA crosslinking",
-        "isCorrect": true,
-        "rationale": "DNA crosslinking is associated with dacarbazine and cannot explain lymphocyte expansion after cytokine therapy. IL-2 increases immune destruction by expanding T and natural killer cells."
+        "isCorrect": false,
+        "rationale": "DNA crosslinking is the action of an alkylating drug, not of a cytokine that expands lymphocytes."
       },
       {
         "text": "Reduced GLI transcriptional signaling",
@@ -752,8 +752,8 @@
       },
       {
         "text": "Tumor BRAF activation",
-        "isCorrect": false,
-        "rationale": "This finding is required before vemurafenib use and would create a second key if another option were marked correct. The item therefore requires correction."
+        "isCorrect": true,
+        "rationale": "The drug that can activate wild-type BRAF and cause a second skin cancer is a BRAF inhibitor, so an activating tumor BRAF mutation must be documented first."
       },
       {
         "text": "Tumor CDKN2A activation",
@@ -762,8 +762,8 @@
       },
       {
         "text": "Tumor PD-L1 activation",
-        "isCorrect": true,
-        "rationale": "PD-L1 expression concerns immune-checkpoint signaling and does not select vemurafenib. Confirmed BRAF activation is required before using this drug."
+        "isCorrect": false,
+        "rationale": "PD-L1 status guides PD-1 blockade. It is not the finding required before a BRAF inhibitor."
       }
     ]
   },
@@ -843,13 +843,13 @@
       },
       {
         "text": "Nivolumab",
-        "isCorrect": false,
-        "rationale": "Nivolumab is the anti-PD-1 antibody described and would be correct because PD-L1 may be expressed by tumor cells. Another keyed option would create a second key."
+        "isCorrect": true,
+        "rationale": "Nivolumab blocks PD-1, the T-cell receptor whose ligand, PD-L1, can be displayed by the tumor."
       },
       {
         "text": "Vemurafenib",
-        "isCorrect": true,
-        "rationale": "Vemurafenib inhibits mutated BRAF rather than an inhibitory T-cell receptor. The described checkpoint drug is nivolumab."
+        "isCorrect": false,
+        "rationale": "Vemurafenib inhibits mutant BRAF inside the tumor cell. It is not an antibody against a T-cell inhibitory receptor."
       },
       {
         "text": "Vismodegib",
@@ -939,8 +939,8 @@
       },
       {
         "text": "T-cell activation",
-        "isCorrect": false,
-        "rationale": "T-cell activation is the correct consequence of CTLA-4 blockade and would create a second key if another option were marked correct."
+        "isCorrect": true,
+        "rationale": "Removing CTLA-4 inhibition lets CD28 continue to activate the T cell."
       },
       {
         "text": "BRAF inhibition",
@@ -949,8 +949,8 @@
       },
       {
         "text": "Tumor DNA crosslinking",
-        "isCorrect": true,
-        "rationale": "DNA crosslinking is caused by dacarbazine and does not result from CTLA-4 blockade. Blocking CTLA-4 increases CD28-B7 signaling and T-cell activation."
+        "isCorrect": false,
+        "rationale": "DNA crosslinking is cytotoxicity from an alkylating agent, not the cellular result of CTLA-4 blockade."
       },
       {
         "text": "PD-L1 expression",
@@ -971,8 +971,8 @@
       },
       {
         "text": "Activating NRAS mutation",
-        "isCorrect": false,
-        "rationale": "Congenital melanocytic nevi usually contain activating NRAS mutations, so this option is correct and would create a second key."
+        "isCorrect": true,
+        "rationale": "Congenital melanocytic nevi commonly carry an activating NRAS mutation."
       },
       {
         "text": "Inactivating PTCH mutation",
@@ -986,8 +986,8 @@
       },
       {
         "text": "Inactivating CDKN2A mutation",
-        "isCorrect": true,
-        "rationale": "CDKN2A loss is associated with familial melanoma and secondary melanoma progression, not the characteristic mutation of a congenital nevus. Activated NRAS is the best match."
+        "isCorrect": false,
+        "rationale": "CDKN2A inactivation is a familial melanoma-predisposition lesion, not the usual activating mutation in a congenital melanocytic nevus."
       }
     ]
   },

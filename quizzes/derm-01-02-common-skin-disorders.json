@@ -134,8 +134,8 @@
     "options": [
       {
         "text": "Seborrheic keratosis",
-        "isCorrect": false,
-        "rationale": "The morphology fits, but this option is incorrect because another keyed option is required only if a distinct diagnosis were described. For this item, no finding would favor another listed lesion."
+        "isCorrect": true,
+        "rationale": "A seborrheic keratosis is a superficial epidermal lesion that can be scraped away, leaving a pink moist base with little bleeding."
       },
       {
         "text": "Cherry angioma",
@@ -149,8 +149,8 @@
       },
       {
         "text": "Epidermal inclusion cyst",
-        "isCorrect": true,
-        "rationale": "This option is not supported by the described superficial behavior; an epidermal inclusion cyst is a mobile subcutaneous nodule. It would require a punctum and recurrent cheesy discharge."
+        "isCorrect": false,
+        "rationale": "An epidermal inclusion cyst is a mobile subcutaneous nodule, often with a punctum and cheesy contents. It does not lift off the surface when scraped."
       },
       {
         "text": "Pedunculated acrochordon",
@@ -244,9 +244,9 @@
         "rationale": "A delayed eruption after sensitization supports allergic contact dermatitis. This would fit dermatitis appearing 12-48 hours after allergen re-exposure."
       },
       {
-        "text": "Pain after cumulative exposure",
+        "text": "Pruritus at the moment of first contact",
         "isCorrect": false,
-        "rationale": "This strongly supports irritant disease, but it is not keyed here because the keyed option states the more fundamental differentiating feature. It would be correct if the task emphasized symptoms."
+        "rationale": "Immediate itch on first contact suggests a different process. Irritant dermatitis is favored by the lack of a prior sensitization requirement, not by an instantaneous first-exposure itch."
       },
       {
         "text": "No prior sensitization required",
@@ -293,9 +293,9 @@
     "cited_learning_objective": "Discuss treatment strategies",
     "options": [
       {
-        "text": "Persistent epidermal cyst sac",
+        "text": "Ruptured cyst wall that has fully resorbed",
         "isCorrect": false,
-        "rationale": "This is the mechanism of recurrence, but it is not keyed here because the keyed option names the required definitive intervention. It would be correct if the lead-in asked for the recurring structure."
+        "rationale": "A wall that has resorbed cannot refill the nodule. Recurrence after squeezing occurs when the cyst sac remains or excision is incomplete."
       },
       {
         "text": "Residual vascular channel network",
@@ -454,13 +454,13 @@
     "options": [
       {
         "text": "Comedone formation then dermal rupture",
-        "isCorrect": false,
-        "rationale": "This sequence correctly links follicular plugging to pressurized rupture and deep nodulocystic inflammation, but it is not keyed because the keyed option is designated below."
+        "isCorrect": true,
+        "rationale": "Follicular plugging forms a comedone; rupture into the dermis produces the deep nodulocystic inflammatory lesion."
       },
       {
         "text": "Telangiectasia formation then facial flushing",
-        "isCorrect": true,
-        "rationale": "This sequence describes rosacea rather than progression to deep acne. It would be correct if the question concerned vascular manifestations of rosacea."
+        "isCorrect": false,
+        "rationale": "Telangiectasia and flushing are a rosacea sequence. They do not link follicular obstruction to deep acne inflammation."
       },
       {
         "text": "Scale formation then plaque fissuring",
@@ -523,13 +523,13 @@
       },
       {
         "text": "Topical metronidazole with daily sunscreen",
-        "isCorrect": true,
-        "rationale": "This regimen targets rosacea rather than mixed acne. It would be appropriate if central facial erythema and papules occurred without comedones."
+        "isCorrect": false,
+        "rationale": "Metronidazole and sunscreen treat rosacea. Comedones indicate acne, which metronidazole does not treat."
       },
       {
         "text": "Topical retinoid with benzoyl peroxide",
-        "isCorrect": false,
-        "rationale": "A topical retinoid addresses follicular plugging, while benzoyl peroxide adds antibacterial and comedolytic effects. This would be an appropriate foundation for mild mixed acne."
+        "isCorrect": true,
+        "rationale": "Open and closed comedones with papules and pustules, and no nodules or scars, are mild to moderate acne. A topical retinoid plus benzoyl peroxide is appropriate initial therapy."
       },
       {
         "text": "High-potency steroid with calcipotriene",

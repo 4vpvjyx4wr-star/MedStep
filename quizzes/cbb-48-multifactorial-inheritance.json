@@ -133,9 +133,9 @@
     "cited_learning_objective": "Describe how the threshold model works to explain multifactorial diseases.",
     "options": [
       {
-        "text": "Total liability remains below threshold",
+        "text": "Total liability has crossed the threshold",
         "isCorrect": false,
-        "rationale": "This is the correct mechanism conceptually, but this option is not keyed because the decisive wording is total liability rather than the requested immediate state. It would be correct if the question asked why the phenotype remains absent."
+        "rationale": "Crossing the threshold is what produces the phenotype. An unaffected person still has combined liability below the threshold."
       },
       {
         "text": "Genetic variance equals environmental variance",
@@ -165,9 +165,9 @@
     "cited_learning_objective": "Describe how the threshold model works to explain multifactorial diseases.",
     "options": [
       {
-        "text": "Higher prevalence in the lower-threshold sex",
+        "text": "Higher prevalence in the higher-threshold sex",
         "isCorrect": false,
-        "rationale": "This states the expected relationship but is not keyed because the question emphasizes the population-level consequence rather than recurrence. It would be correct if prevalence alone were requested."
+        "rationale": "A higher threshold makes expression less likely, so that sex is less often affected. Prevalence is higher in the sex with the lower threshold."
       },
       {
         "text": "Equal prevalence despite different thresholds",
@@ -234,9 +234,9 @@
         "rationale": "Population prevalence is not presented as differing between the families. This would matter if the two probands came from populations with different baseline frequencies."
       },
       {
-        "text": "Greater inferred familial liability",
+        "text": "Lower inferred familial liability",
         "isCorrect": false,
-        "rationale": "This is closely related but is not keyed because the requested feature is the proband characteristic signaling that liability. It would be correct if the question asked for the underlying family-level interpretation."
+        "rationale": "Lower familial liability would predict a lower, not higher, sibling recurrence risk. The higher risk follows the more severe proband phenotype."
       },
       {
         "text": "More severe proband expression",
@@ -276,9 +276,9 @@
         "rationale": "Different sex-specific thresholds imply unequal liability among affected members. This would require identical thresholds in both sexes."
       },
       {
-        "text": "The woman with higher inferred liability",
+        "text": "The affected man from the commoner group",
         "isCorrect": false,
-        "rationale": "This correctly describes the affected woman's liability but is not keyed because the question asks which parent confers greater recurrence risk rather than why. It would be correct if the lead-in asked for the liability interpretation."
+        "rationale": "Affected men are the more commonly affected sex in pyloric stenosis and transmit the lower recurrence risk. The affected woman, from the rarer group, transmits the higher risk."
       },
       {
         "text": "The affected woman from the rarer group",
@@ -367,9 +367,9 @@
         "rationale": "Near-complete genetic identity characterizes monozygotic twins. This would describe monozygotic rather than dizygotic pairs."
       },
       {
-        "text": "They share similar environments but fewer genes",
+        "text": "They share fewer environments but all of the genes",
         "isCorrect": false,
-        "rationale": "This accurately describes the control logic but is not keyed because the question emphasizes the intended comparison. It would be correct if the lead-in asked for their defining study characteristic."
+        "rationale": "Dizygotic twins do not share their entire genome. They are useful because they share environment about as much as monozygotic twins while sharing fewer genes."
       },
       {
         "text": "They eliminate every source of environmental variation",
@@ -468,9 +468,9 @@
         "rationale": "Identical concordance would yield a heritability estimate of zero. This would explain absence of an estimated genetic contribution."
       },
       {
-        "text": "Monozygotic twins shared more environmental exposures",
+        "text": "Monozygotic twins were less genetically identical",
         "isCorrect": false,
-        "rationale": "This is the underlying study bias but is not keyed because the question asks for the methodological problem's effect on interpretation. It would be correct if the lead-in asked which assumption was violated."
+        "rationale": "Monozygotic twins are treated as genetically identical. Heritability above 1 is produced when they also share more environment, which inflates their concordance."
       },
       {
         "text": "Greater monozygotic environmental sharing inflated concordance",
@@ -485,9 +485,9 @@
     "cited_learning_objective": "Explain how twin studies and concordance values can be used to calculate heritability and what the value indicates",
     "options": [
       {
-        "text": "60% genetic and 40% non-genetic variation",
+        "text": "60% environmental and 40% genetic variation",
         "isCorrect": false,
-        "rationale": "This is the correct numeric division but is not keyed because the question asks for the interpretation of total phenotypic variation. It would be correct if the lead-in requested percentages alone."
+        "rationale": "That split would be a heritability of 0.40. A heritability of 0.60 means about 60% of trait variance is genetic."
       },
       {
         "text": "60% genetic contribution to total trait variance",
@@ -645,9 +645,9 @@
     "cited_learning_objective": "Explain how genome wide association studies work and how they can be used to identify genes that contribute to multifactorial conditions",
     "options": [
       {
-        "text": "Associated alleles contribute incompletely to liability",
+        "text": "Associated alleles fully determine who is affected",
         "isCorrect": false,
-        "rationale": "This accurately describes why carriers may remain unaffected but is not keyed because the question asks why population comparison is required. It would answer a lead-in asking why carrier status is non-deterministic."
+        "rationale": "If carrier status fully determined disease, population comparison would be unnecessary. The association is non-deterministic, so it is recognized by comparing cases and controls."
       },
       {
         "text": "Every associated allele has equal effect",

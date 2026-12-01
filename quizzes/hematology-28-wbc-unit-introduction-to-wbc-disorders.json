@@ -133,9 +133,9 @@
     "cited_learning_objective": "To understand the cellular elements of the CBC",
     "options": [
       {
-        "text": "ANC of 14,400 cells/µL",
+        "text": "ANC of 16,200 cells/µL",
         "isCorrect": false,
-        "rationale": "Although 14,400 is the correct arithmetic product, the lecture's pattern examples calculate ANC from bands plus neutrophils and use that result to identify neutrophilia. This option is incorrect because the requested value must be expressed using the same calculated count without rounding ambiguity; an exact duplicate key would result, so this distractor represents an invalid alternative and should not be selected."
+        "rationale": "Eighteen thousand times 0.90 is 16,200, which adds an extra tenth beyond the segmented neutrophils and bands. Those fractions together are 80%, so the absolute neutrophil count is 14,400 per µL."
       },
       {
         "text": "ALC of 14,400 cells/µL",
@@ -320,19 +320,19 @@
     ]
   },
   {
-    "question": "Which abnormality represents cellular dysfunction rather than an abnormal circulating leukocyte number?",
+    "question": "Which abnormality is caused by failure of phagosomes to fuse with lysosomes, rather than by an abnormal circulating leukocyte count?",
     "difficulty_order": "2nd",
     "cited_learning_objective": "To understand states of high and low WBC's, and their root causes",
     "options": [
       {
         "text": "Reduced neutrophil chemotaxis",
         "isCorrect": false,
-        "rationale": "Reduced chemotaxis is a qualitative defect, but the requested classification is better represented by an established named disorder affecting microbicidal activity."
+        "rationale": "Impaired chemotaxis is a motility defect, as in leukocyte adhesion deficiency, not a failure of phagosome-lysosome fusion."
       },
       {
         "text": "Chronic granulomatous disease",
         "isCorrect": false,
-        "rationale": "Chronic granulomatous disease is a qualitative microbicidal disorder, but another option equally represents cellular dysfunction. This creates ambiguity and therefore cannot serve as a valid distractor."
+        "rationale": "Chronic granulomatous disease is a defective oxidative burst. Phagosomes still form; the missing step is NADPH-oxidase killing, not lysosomal fusion."
       },
       {
         "text": "Absolute neutrophil deficiency",
@@ -342,12 +342,12 @@
       {
         "text": "Leukocyte adhesion deficiency",
         "isCorrect": false,
-        "rationale": "Leukocyte adhesion deficiency is also a qualitative disorder. Because it independently satisfies the lead-in, it would constitute a second correct answer."
+        "rationale": "Leukocyte adhesion deficiency impairs endothelial adhesion and migration. It does not prevent phagosomes from fusing with lysosomes."
       },
       {
         "text": "Defective phagolysosome formation",
         "isCorrect": true,
-        "rationale": "Defective phagolysosome formation impairs leukocyte function rather than defining an increased or decreased circulating count."
+        "rationale": "Chediak-Higashi syndrome prevents phagosomes from fusing with lysosomes, so ingested organisms are not delivered to lysosomal killing."
       }
     ]
   },
@@ -485,14 +485,14 @@
     "cited_learning_objective": "To understand the steps of myeloid and lymphoid hematopoiesis",
     "options": [
       {
-        "text": "Administer prophylactic filgrastim",
+        "text": "Start empiric antifungal therapy",
         "isCorrect": false,
-        "rationale": "Filgrastim is an appropriate G-CSF form for prevention when risk exceeds 20%, but another option describing the long-acting form would also be acceptable unless timing or formulation distinguishes them."
+        "rationale": "Antifungal therapy is not prophylaxis against febrile neutropenia before the cycle begins. Primary prevention at this risk is a granulocyte colony-stimulating factor."
       },
       {
-        "text": "Administer prophylactic pegfilgrastim",
+        "text": "Transfuse platelets before the cycle",
         "isCorrect": false,
-        "rationale": "Pegfilgrastim is also appropriate prophylactic G-CSF. Without a formulation constraint, this would be a second correct treatment."
+        "rationale": "Platelet transfusion does not prevent febrile neutropenia. Prophylactic G-CSF is the growth-factor step before a high-risk cycle."
       },
       {
         "text": "Observe without growth support",
@@ -517,14 +517,14 @@
     "cited_learning_objective": "To understand the steps of myeloid and lymphoid hematopoiesis",
     "options": [
       {
-        "text": "Begin therapeutic filgrastim",
+        "text": "Start prompt empiric antibiotics",
         "isCorrect": false,
-        "rationale": "Filgrastim is a G-CSF formulation, but the source statement applies to G-CSF as a class in established febrile neutropenia. This specific option therefore overlaps with the correct class-level answer."
+        "rationale": "Empiric antibiotics are effective treatment for fever with neutropenia, so they are not the intervention described as ineffective. Therapeutic G-CSF does not treat established febrile neutropenia."
       },
       {
-        "text": "Begin therapeutic pegfilgrastim",
+        "text": "Obtain cultures before antibiotics",
         "isCorrect": false,
-        "rationale": "Pegfilgrastim is long-acting G-CSF, so this also overlaps with the class-level answer and would create a second key."
+        "rationale": "Cultures are part of effective management and are not the intervention described as ineffective. Adding therapeutic G-CSF does not reverse established febrile neutropenia."
       },
       {
         "text": "Begin therapeutic G-CSF",

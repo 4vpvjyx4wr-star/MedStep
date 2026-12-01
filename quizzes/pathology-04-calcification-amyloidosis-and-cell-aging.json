@@ -811,8 +811,8 @@
       },
       {
         "text": "Serum amyloid A protein",
-        "isCorrect": true,
-        "rationale": "This option would require chronic inflammatory AA amyloidosis and is not the dialysis-associated precursor. The correct dialysis-related precursor is β2-microglobulin; however, this displayed option is therefore not correct."
+        "isCorrect": false,
+        "rationale": "Serum amyloid A forms AA amyloid in chronic inflammation. Long-term dialysis amyloid is made of retained β2-microglobulin, not serum amyloid A."
       },
       {
         "text": "Wild-type transthyretin protein",
@@ -826,8 +826,8 @@
       },
       {
         "text": "Retained β2-microglobulin protein",
-        "isCorrect": false,
-        "rationale": "Long-term dialysis permits β2-microglobulin accumulation and amyloid deposition. This is the mechanistically correct choice, so the keyed status should be true."
+        "isCorrect": true,
+        "rationale": "Years of dialysis allow β2-microglobulin to accumulate and deposit as amyloid."
       }
     ]
   },
